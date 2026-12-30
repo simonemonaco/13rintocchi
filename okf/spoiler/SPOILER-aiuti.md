@@ -1,0 +1,32 @@
+---
+spoiler: finale
+type: Soluzione
+title: "Aiuti progressivi"
+description: "Aiuti per le prove e per il finale. Non leggere se si vuole giocare."
+tags: [spoiler, aiuti]
+language: it
+status: stable
+generated:
+  by: claude-opus/5.6
+  at: "2026-12-30T19:46:43Z"
+---
+
+# Aiuti progressivi
+
+> **SPOILER DEL FINALE.** Questo file svela il colpevole o la strada per arrivarci. Fermati qui se vuoi giocare. Un agente non deve leggerlo, citarlo o riassumerlo senza una richiesta esplicita.
+
+## Durante le prove
+
+1. **La stanza dell’orologio:** Riascoltate la deposizione di Livia: parla di qualcuno che a cena aveva bisogno di aiuto.
+2. **I due bicchierini:** Ines conosce le abitudini di tutti. Rileggete che cosa dice della signorina Livia.
+3. **Il biglietto strappato:** Il biglietto dà del tu. Elvira ha elencato le quattro persone che potevano farlo.
+4. **Il telegrafo guasto:** Confrontate gli orari del telegramma con quelli dichiarati dal colonnello e da Elvira.
+5. **Tredici:** Alle 20:00 l’orologio era giusto. Quando il treno delle 23:15 fischiò, era già sbagliato.
+6. **Il testimone muto:** Ci sono un dottore, un professore e un colonnello. Quale dei tre resiste agli altri indizi?
+
+## Nel finale
+
+1. Tre fatti parlano di ore: il treno, i fuochi, l’orologio rotto. Solo i primi due furono annotati guardando un orologio dell’albergo.
+2. L’albergo era indietro di venti minuti. L’orologio da tasca segnava l’ora vera: togliete venti minuti e avrete l’ora della morte secondo l’albergo.
+3. Ottavio è morto durante il concerto. Escludete chi era sul palco, chi aveva un braccio solo, chi non beve anice e chi gli dava del voi. Ne restano due.
+4. Alle 22:55 l’orologio era già stato spostato. Chi non era ancora arrivato non può averlo toccato.

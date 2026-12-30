@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<!-- SPOILER DEL FINALE: questo codice contiene la soluzione. Aprirlo nel browser va bene, leggerlo no. -->
+<html lang="it"><head><meta charset="utf-8">
+<title>Il tredicesimo rintocco</title>
+<meta name="claude:search" content="Gioco giallo collaborativo per una cena di Capodanno in 7 persone, ambientato in un grand hotel innevato nel 1926. Si apre su uno schermo: capitoli da leggere, prove a tavola con timer, indizi, taccuino dei sospettati e finale. Include preparazione e soluzione. Grafica art déco bordeaux e rosa. Simile a una cena con delitto o a una escape room casalinga.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#3a0d1e;--deep:#28070f;--up:#54172c;--ink:#fbeae0;--soft:#eebfae;--hot:#ff7657;--paper:#f8e4d6;--dark:#2b0a14}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:clamp(17px,1.35vw,23px)/1.5 "Alegreya Sans","Gill Sans",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Limelight,"Broadway",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,76px)}h2{font-size:clamp(32px,4vw,52px)}h3{font-size:clamp(22px,2.2vw,30px)}
+p{margin:0 0 .9em;max-width:66ch}ul,ol{padding-left:1.2em;margin:0 0 1em;max-width:66ch}li{margin:.35em 0}
+.band{padding:clamp(26px,4vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+button,.btn{font:700 1em/1.2 "Alegreya Sans",sans-serif;min-height:48px;padding:11px 20px;border-radius:3px;border:2px solid var(--soft);background:none;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.go,.btn.go{background:var(--hot);border-color:var(--hot);color:var(--dark)}button:hover,.btn:hover{border-color:#fff}
+button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:1em 0}a{color:var(--hot)}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);display:flex;overflow-x:auto;padding:0 max(3vw,8px)}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-weight:700;font-size:17px;padding:13px 13px 10px;border-bottom:3px solid transparent}nav a[aria-current]{color:#fff;border-color:var(--hot)}
+.paper{background:var(--paper);color:var(--dark);padding:clamp(18px,2.6vw,36px);border-radius:3px}.paper p:last-child{margin:0}
+details{border-top:1px solid #8d4a5e;padding:4px 0}summary{cursor:pointer;font-weight:700;padding:12px 0}
+.small{font-size:.86em;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav aria-label="Sezioni"><a href="#inizio">Inizio</a><a href="#prepara">Prepara</a><a href="#gioco">Gioca</a><a href="#taccuino">Taccuino</a><a href="#soluzione">Soluzione</a></nav>
+
+<section class="v" id="v-inizio">
+<style>
+#v-inizio{position:relative;min-height:calc(100svh - 50px);display:flex;flex-direction:column;background:#8d3148}
+#v-inizio .sky{flex:1 0 auto;width:100%;display:block;height:max(300px,calc(100svh - 310px))}
+#v-inizio .cap{background:var(--bg);padding:clamp(20px,3vw,40px) max(5vw,16px)}
+#v-inizio .cap .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px 5vw;align-items:end}
+#v-inizio h1{margin:0}@media(max-width:760px){#v-inizio .cap .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<svg class="sky" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Il Grand Hotel Aurora sotto la neve, con la torre dell'orologio">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a1230"/><stop offset="1" stop-color="#d9705f"/></linearGradient>
+<linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9df"/><stop offset="1" stop-color="#e5a7a2"/></linearGradient>
+<pattern id="w" width="44" height="58" patternUnits="userSpaceOnUse"><path d="M12 48V20a10 10 0 0 1 20 0v28z" fill="#ffd9a0"/><path d="M22 10v38M12 30h20" stroke="#7a2038" stroke-width="2"/><path d="M9 49h26v4H9z" fill="#ffe9df"/></pattern>
+<pattern id="fl" width="120" height="110" patternUnits="userSpaceOnUse"><g fill="#fff"><circle cx="14" cy="20" r="2.6"/><circle cx="62" cy="52" r="1.8"/><circle cx="98" cy="12" r="2"/><circle cx="36" cy="88" r="2.2"/><circle cx="106" cy="80" r="3"/></g></pattern></defs>
+<path fill="url(#s)" d="M0 0h1200v560H0z"/>
+<path fill="#b5525c" d="M0 330 130 190l90 80 150-170 130 150 110-90 150 130 140-190 160 170 140-110v400H0z"/>
+<path fill="#f6c3b4" d="m370 100-62 70 34-8 24 26 30-22 34 14zM900 100l-52 71 30-8 22 24 26-26 36 8z"/>
+<path fill="#8a2f49" d="M0 430 180 320l160 90 200-90 210 80 190-90 260 110v160H0z"/>
+<g><path fill="#7a2038" d="M250 330h700v190H250z"/><path fill="#5d142a" d="M770 330h180v190H770z"/><path fill="url(#w)" d="M264 336h220v174H264zM716 336h220v174H716z"/>
+<path fill="#4a0f22" d="M236 332 276 268h648l40 64z"/><path fill="url(#sn)" d="M236 332 276 268h648l40 64c-30-14-50 6-80-8s-60 10-90-4-70 12-110-2-80 10-120-2-90 12-130 0-70 10-98 2z"/>
+<path fill="#8d2a44" d="M520 170h160v350H520z"/><path fill="#6b1b33" d="M630 170h50v350h-50z"/>
+<path fill="#4a0f22" d="M504 174 600 40l96 134z"/><path fill="url(#sn)" d="M504 174 600 40l96 134c-18-10-30 6-48-4s-32 8-50-2-32 8-48 0-28 10-46 6z"/><path d="M600 40V12" stroke="#ffe9df" stroke-width="4"/><circle cx="600" cy="12" r="6" fill="#ffd9a0"/>
+<circle cx="600" cy="244" r="60" fill="#4a0f22"/><circle cx="600" cy="244" r="52" fill="#fff1dc"/><g stroke="#4a0f22" stroke-width="4"><path d="M600 198v9M600 281v9M554 244h9M637 244h9M577 204l4 8M623 204l-4 8M577 284l4-8M623 284l-4-8M560 221l8 4M640 221l-8 4M560 267l8-4M640 267l-8-4"/></g>
+<path d="M600 244 596 214" stroke="#2b0a14" stroke-width="7" stroke-linecap="round"/><path d="M600 244 594 204" stroke="#ff5a3c" stroke-width="4" stroke-linecap="round"/><circle cx="600" cy="244" r="6" fill="#2b0a14"/>
+<path fill="url(#w)" d="M528 322h132v116H528z"/><path fill="#ffd9a0" d="M572 520v-54a28 28 0 0 1 56 0v54z"/><path d="M600 440v80" stroke="#7a2038" stroke-width="3"/><path fill="#ffe9df" d="M548 440h104l10 10H538z"/></g>
+<path fill="url(#sn)" d="M0 480c140-30 260 40 420 26s120 10 180 10 90-6 190-10 260-60 410-20v80H0z"/><path fill="#ffd9a0" opacity=".45" d="M576 516h48l60 44H516z"/>
+<g fill="#4a0f22"><path d="m110 340 50 90h-26l38 66H48l38-66H60zM1080 330l54 96h-28l42 72h-136l42-72h-28zM1010 420l32 56h-16l22 36h-76l22-36h-16z"/></g><g fill="#ffe9df"><path d="m110 340 24 43c-14-4-16 6-26 2s-12 6-22-2zM1080 330l26 46c-14-4-18 6-28 2s-12 6-24-2z"/></g>
+<path fill="url(#fl)" d="M0 0h1200v560H0z" opacity=".85"/></svg>
+<div class="cap"><div class="in"><div><h1>Il tredicesimo rintocco</h1></div><div><p>Un giallo da risolvere insieme durante la cena di Capodanno. Sette persone, un delitto di cent’anni fa, tempo fino a mezzanotte.</p><div class="row" style="margin-bottom:0"><a class="btn go" href="#gioco">Comincia la serata</a><a class="btn" href="#prepara">Prepara</a></div></div></div></div>
+</section>
+
+<section class="v band" id="v-prepara" hidden><div class="in">
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 5vw;margin-bottom:38px}
+.send{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px;margin:16px 0}
+.send div{background:var(--up);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:3px}.send button{padding:8px 14px;min-height:44px;flex:none}
+textarea{width:100%;height:220px;font:16px/1.4 "Alegreya Sans",sans-serif;padding:12px;background:var(--paper);color:var(--dark);border:0}
+.plan div{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 16px;padding:9px 0;border-top:1px solid #8d4a5e;align-items:center}.plan b{font-weight:700}
+.plan i{display:block;font-style:normal;background:var(--soft);color:var(--dark);padding:5px 10px;font-weight:700;border-radius:2px;white-space:nowrap;min-width:max-content}@media(max-width:600px){.plan div{grid-template-columns:minmax(0,1fr)}.plan i{white-space:normal;min-width:min(100%,15em)}}.plan .cut i{background:none;box-shadow:inset 0 0 0 2px var(--soft);color:var(--ink)}
+</style>
+<h2>Si prepara in venti minuti</h2>
+<p>Puoi giocare anche tu: questa pagina non rivela nulla. L’unica sezione con la soluzione è l’ultima.</p>
+<div class="two"><div><h3>Che cosa serve</h3><ul><li>Uno schermo con questa pagina aperta: tv, portatile o tablet.</li><li>Una decina di fogli bianchi e qualche penna.</li><li>Due sciarpe o tovaglioli per bendare gli occhi.</li><li>Cinque assaggi dalla cucina, per esempio cannella, miele, limone, cioccolato fondente e semi di finocchio o anice. Chiedi prima se ci sono allergie.</li><li>Una scatola chiusa con dentro la bottiglia di mezzanotte, o un dolce. Si apre solo a caso risolto.</li></ul></div>
+<div><h3>Come funziona</h3><ul><li>Siete un’unica squadra: nessuno di voi è l’assassino.</li><li>Ognuno riceve la deposizione di un sospettato del 1926 e la racconta agli altri a parole sue.</li><li>Fra una portata e l’altra c’è una prova. Superata, fallita o saltata, l’indizio arriva sempre.</li><li>Ogni prova superata vale una chiave: nel finale si spende per avere un aiuto.</li><li>Chi legge ad alta voce cambia a ogni capitolo.</li></ul></div></div>
+<h3>Manda le sette deposizioni</h3>
+<p>Copia ogni messaggio e invialo in privato a una persona, senza leggerlo. Tieni l’ultimo per te. In alternativa, a tavola passate il telefono e ognuno apre solo il proprio.</p>
+<div class="send" id="send"></div><div id="peek" hidden><label for="ptext" id="plab"></label><textarea id="ptext" readonly></textarea><button id="pclose">Chiudi e nascondi</button></div>
+<h3 style="margin-top:38px">Il ritmo della serata</h3>
+<p>Circa un’ora e mezza di gioco, distribuita sulla cena. Le prove con il bordo vuoto sono le prime da tagliare.</p>
+<div class="plan" id="plan"></div>
+<div class="two" style="margin-top:28px"><div><h3>Se andate lunghi</h3><ul><li>Usate «Salta la prova»: l’indizio compare subito.</li><li>Se la tavola si è stancata, «Vai al finale» consegna tutti gli indizi rimasti. Da lì bastano quindici minuti.</li><li>Il finale va iniziato entro le 23:15 circa, così il brindisi resta libero.</li></ul></div><div><h3>Se volete di più</h3><p>All’aperitivo potete aggiungere <a href="https://alespalluto.itch.io/aperitivo-con-delitto">Aperitivo con Delitto</a> di Alessio Spalluto, gioco gratuito e collaborativo di circa venti minuti: tre pagine da stampare e cinque bicchieri. È una storia a parte, perfetta come riscaldamento.</p></div></div>
+<div class="row"><a class="btn go" href="#gioco">Comincia la serata</a><button id="reset">Azzera la partita</button></div><p class="small" id="rmsg" role="status"></p>
+</div></section>
+
+<section class="v" id="v-gioco" hidden>
+<style>
+.steps{display:flex;gap:6px;overflow-x:auto;padding:12px max(5vw,16px);background:var(--up)}.steps button{flex:none;min-height:44px;padding:6px 14px;border:0;font-size:16px;color:var(--soft)}.steps button[aria-current]{background:var(--paper);color:var(--dark)}
+.play{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 5vw;align-items:start}@media(max-width:860px){.play{grid-template-columns:minmax(0,1fr)}}
+.story{font-size:1.12em}.clock{font:400 clamp(54px,8vw,104px)/1 Limelight,serif;font-variant-numeric:tabular-nums;margin:.1em 0}
+.trial{background:var(--up);padding:clamp(18px,2.4vw,32px);border-radius:3px}.clue{margin-top:30px}.clue h3{color:#a02a1c}.foot{border-top:1px solid #8d4a5e;margin-top:30px;padding-top:6px;justify-content:space-between}
+.secret{background:var(--paper);color:var(--dark);font:400 clamp(24px,3vw,40px)/1.2 Limelight,serif;padding:24px;margin:12px 0;border-radius:3px}
+#scene{position:fixed;inset:0;z-index:9;background:var(--deep);display:flex;flex-direction:column}#scene svg{flex:1;width:100%;min-height:0}#scene p{margin:0;padding:12px 16px;text-align:center;max-width:none;font-weight:700}
+</style>
+<div class="steps" id="steps"></div><div class="band"><div class="in" id="stage"></div></div></section>
+
+<section class="v band" id="v-taccuino" hidden><div class="in">
+<style>
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:14px;margin:18px 0 30px}
+.sus{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;text-align:left;align-items:center;justify-content:stretch;padding:0 12px 0 0;border:0;background:var(--paper);color:var(--dark);min-height:104px;overflow:hidden}
+.sus svg{width:84px;height:104px;background:#eeb6a4;display:block}.sus b{display:block;font-size:1.06em}.sus span{font-weight:500;font-size:.88em;display:block}.sus[aria-pressed=true]{opacity:.42}.sus[aria-pressed=true] b{text-decoration:line-through 3px #a02a1c}
+.ev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.ev .paper{padding:20px}.ev h3{font-size:1.25em;color:#a02a1c}
+</style>
+<h2>Il taccuino</h2><p>Toccate un sospettato per escluderlo, toccatelo di nuovo per riammetterlo.</p><div class="board" id="b1"></div><h3>Indizi raccolti</h3><div class="ev" id="ev"></div></div></section>
+
+<section class="v band" id="v-soluzione" hidden><div class="in">
+<style>
+.tl{margin:14px 0 34px}.tl div{display:grid;grid-template-columns:5em 5em minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid #8d4a5e}.tl b{font-variant-numeric:tabular-nums}.tl b+b{color:var(--hot)}
+.why div{padding:10px 0;border-top:1px solid #8d4a5e}
+</style>
+<div id="lock"><h2>Qui c’è il colpevole</h2><p>Questa sezione svela tutto il caso. Se vuoi giocare anche tu, torna indietro. Se invece preferisci condurre la serata, aprila pure.</p><div class="row"><a class="btn go" href="#prepara">Torna alla preparazione</a><button id="open">Mostra la soluzione</button></div></div>
+<div id="sol" hidden><h2>È stato il dottor Guido Ferrante</h2><p>Ferrante non era medico. Ottavio, suo compagno di scuola, lo aveva scoperto scrivendo all’università e teneva la risposta nella torre. Dopo cena il falso dottore chiese la chiave dell’ultimo piano con la scusa di una cameriera malata, salì e spostò indietro di venti minuti l’orologio che regolava tutto l’albergo.</p><p>Alle 23:15 dell’albergo incontrò Ottavio, bevve con lui e lo colpì. Poi ruppe l’orologio da tasca, che segnava l’ora vera: le 23:50. Tornò di sotto e aspettò che le lancette dell’albergo arrivassero a quell’ora, in mezzo a quaranta testimoni.</p>
+<h3>I due orari della notte</h3><div class="tl" id="tl"></div><h3>Perché gli altri sono innocenti</h3><div class="why" id="why"></div>
+<h3 style="margin-top:34px">Come si arriva alla soluzione</h3><ol><li>Il treno delle 23:15 fischia alle 22:55 e i fuochi di mezzanotte partono alle 23:40: l’albergo è indietro di venti minuti.</li><li>L’orologio da tasca era giusto, quindi Ottavio è morto alle 23:30 dell’albergo, durante il concerto.</li><li>A quell’ora l’alibi del brindisi non vale più. Contano le due mani, l’anice, il «tu» e la presenza in albergo prima delle 22:55.</li><li>La lettera sul titolo falso riguarda solo il dottore, il professore o il colonnello, e conferma.</li></ol></div>
+</div></section>
+<div id="scene" hidden></div>
+
+<script>{
+const $=i=>document.getElementById(i);
+const S=[
+{id:'elvira',n:'Elvira Santacroce',r:'Soprano. Ottavio voleva cancellarle il contratto.',f:'VIENI SU',
+ t:`Quella sera ho cantato nel salone dalle 23:10 alle 23:35, davanti a quaranta ospiti. Al pianoforte c'era il colonnello, che non si è alzato un momento.\n\nAlle 23:40 precise, guardavo l'orologio del salone, dalla valle sono arrivati i botti dei fuochi. Per un attimo ho creduto fossero per me.\n\nOttavio era un uomo formale. Si dava del tu con quattro persone soltanto: con me, con sua nipote Livia, con il dottore, suo compagno di scuola, e con quel prestigiatore. Con tutti gli altri, sempre il voi.`,
+ no:'Elvira cantava davanti a quaranta persone dalle 23:10 alle 23:35. Alle 23:30 dell’albergo non poteva essere nella torre.',
+ a:'<path d="M24 66C8 16 34 8 50 8s42 8 26 58l-9-6c5-10 3-20-2-26q-15 5-30 0c-5 6-7 16-2 26z" fill="#7a2038"/>',c:'#c23a4b',b:'<path d="M34 92q16 14 32 0" fill="none" stroke="#fff1dc" stroke-width="5" stroke-dasharray="1 6" stroke-linecap="round"/><path d="M66 20q22-20 18 8" fill="#ff7657"/>'},
+{id:'guido',n:'Dottor Guido Ferrante',r:'Medico dell’albergo, amico d’infanzia della vittima.',f:'DEVI RIDARMI.',
+ t:`Durante il concerto, dalle 23:10 alle 23:35, ero in biblioteca. Leggevo da solo accanto al camino acceso: la musica lirica mi dà il mal di testa.\n\nHo esaminato io il corpo, prima che chiunque altro lo toccasse. L'orologio da tasca era rotto, fermo alle 23:50. Ho messo per iscritto che la morte risale a quel momento.\n\nAggiungo un fatto che tutti sanno: Livia, la nipote, eredita l'albergo intero.`,
+ no:'',a:'<path d="M26 44C22 14 78 14 74 44l-6-12H32z" fill="#3b2a2a"/>',c:'#efe3da',b:'<path d="M50 92v40" stroke="#c9b4a8" stroke-width="3"/><g fill="none" stroke="#2b0a14" stroke-width="2.5"><circle cx="41" cy="50" r="7"/><circle cx="59" cy="50" r="7"/><path d="M48 50h4"/></g><path d="M40 68q10-7 20 0" fill="#3b2a2a"/>'},
+{id:'livia',n:'Livia Valdemarin',r:'Nipote di Ottavio e unica erede.',f:'CHE COSA',
+ t:`Durante il concerto, dalle 23:10 alle 23:35, ero in camera mia, da sola. Mi si era rotto un tacco e ho perso mezz'ora a cercare altre scarpe.\n\nMi è dispiaciuto per il professor Quarti: due giorni prima era caduto con gli sci e aveva il braccio destro ingessato fino alla spalla. A cena ho dovuto tagliargli io la carne.\n\nCon lo zio avevamo litigato, è vero. Voleva vendere l'albergo e io no.`,
+ no:'Livia è astemia e l’odore dell’anice la fa scappare: non può aver bevuto il secondo bicchierino.',
+ a:'<path d="M24 62V36C24 8 76 8 76 36v26l-10-4V36H34v22z" fill="#e0a05a"/>',c:'#e88f86',b:'<path d="M24 32h52" stroke="#a02a1c" stroke-width="6"/><circle cx="72" cy="30" r="7" fill="#fff1dc"/>'},
+{id:'tancredi',n:'Tancredi Bo',r:'Prestigiatore. Doveva a Ottavio molti soldi.',f:'DA SOLO.',
+ t:`La slitta si era impantanata nella neve. Sono entrato in albergo per la prima volta quella sera alle 23:05, lo dice anche il registro degli arrivi, e avevo ancora i baffi ghiacciati.\n\nDurante il concerto, dalle 23:10 alle 23:35, ero in cantina, da solo, a preparare un trucco con le bottiglie. Un bicchierino non lo rifiuto mai, ma quello non fa di me un assassino.\n\nDalle 23:45 in poi eravamo tutti e sette nel salone, fino al ritrovamento. Mi ci gioco il cilindro.`,
+ no:'Tancredi è arrivato alle 23:05. L’orologio era già stato spostato alle 22:55, quando il treno fischiò, e chi ha ucciso ha agito da solo.',
+ a:'<path d="M30 30V2h40v28z" fill="#2b0a14"/><path d="M20 30h60v6H20z" fill="#2b0a14"/><path d="M30 20h40v7H30z" fill="#c23a4b"/>',c:'#4a1230',b:'<path d="M36 66q7-7 14 0 7-7 14 0-7 5-14 1-7 4-14-1" fill="#2b0a14"/><path d="m50 96-13-7v14zl13-7v14z" fill="#ff7657"/>'},
+{id:'ines',n:'Ines Corvi',r:'Governante. Ottavio l’aveva appena licenziata.',f:'ALLE UNDICI E UN QUARTO.',
+ t:`Durante il concerto, dalle 23:10 alle 23:35, ero in cucina, da sola, a lucidare i calici per il brindisi.\n\nLe chiavi le tengo io. Nel pomeriggio il professore ha voluto quella della torre, per il panorama, e l'ha resa prima delle sei. Dopo cena, alle nove, il dottore mi ha chiesto quella dell'ultimo piano, per una cameriera con la febbre.\n\nLa signorina Livia non tocca un goccio di alcol. Se sente odore di anice, poi, deve uscire dalla stanza.\n\nAl signor Ottavio, in trent'anni, ho sempre dato del voi.`,
+ no:'Chi ha scritto il biglietto dava del tu a Ottavio. Ines, in trent’anni, gli ha sempre dato del voi.',
+ a:'<circle cx="50" cy="14" r="12" fill="#8c7d80"/><path d="M26 46C22 14 78 14 74 46l-8-14H34z" fill="#8c7d80"/>',c:'#2b0a14',b:'<path d="m34 86 16 10 16-10-4 18H38z" fill="#fff1dc"/>'},
+{id:'arturo',n:'Colonnello Arturo Spada',r:'Ufficiale a riposo. Ottavio lo accusava di barare a carte.',f:'TU SAI',
+ t:`Dalle 23:10 alle 23:35 ho accompagnato al pianoforte la signora Santacroce, nel salone. Quaranta testimoni.\n\nPoco prima ero in veranda e ho sentito fischiare il treno della notte, quello che passa alle 23:15. L'orologio dell'albergo segnava le 22:55. Ai miei tempi le ferrovie erano una cosa seria.\n\nIl prestigiatore è arrivato alle 23:05, coperto di neve: gli ho aperto io la porta. Tutti gli altri erano in albergo dal pranzo.`,
+ no:'Il colonnello era al pianoforte davanti a quaranta persone dalle 23:10 alle 23:35. In più dava del voi alla vittima.',
+ a:'<path d="M28 40C26 18 74 18 72 40l-4-8H32z" fill="#e9dcd6"/>',c:'#7b4a2f',b:'<path d="M32 64q9-8 18 0 9-8 18 0 4 8-6 6-8 0-12-4-4 4-12 4-10 2-6-6" fill="#e9dcd6"/><g fill="#ff7657"><circle cx="68" cy="100" r="5"/><circle cx="80" cy="104" r="5"/></g>'},
+{id:'amedeo',n:'Professor Amedeo Quarti',r:'Astronomo. Ottavio gli aveva tolto i fondi per l’osservatorio.',f:'ALLA TORRE',
+ t:`Durante il concerto, dalle 23:10 alle 23:35, ero in terrazza a fumare, da solo. Nevicava, quindi niente stelle.\n\nOttavio aveva un'ossessione che condivido: l'ora esatta. Ogni sera alle 20:00 saliva alla torre e regolava il grande orologio sul segnale telegrafico della stazione. Nello stesso istante regolava il suo orologio da tasca. Quella sera ero con lui: tutti e due perfetti, al secondo.\n\nL'orologio della torre comanda tutti gli altri dell'albergo. Se sbaglia lui, sbagliano tutti.`,
+ no:'Il professore aveva il braccio destro ingessato fino alla spalla e la manovella pesa dodici chili. In più dava del voi alla vittima.',
+ a:'<path d="M16 48c-6-26 14-32 18-34 10-8 24-8 32 0 6 2 24 10 18 34l-12-4-4-14H32l-4 14z" fill="#cfc3c0"/>',c:'#5d6a4a',b:'<g fill="none" stroke="#2b0a14" stroke-width="2.5"><circle cx="41" cy="50" r="8"/><circle cx="59" cy="50" r="8"/></g><path d="M14 92 60 116l-6 12-44-18z" fill="#fff1dc"/>'}];
+const face=s=>`<svg viewBox="0 0 100 124" aria-hidden="true"><path d="M8 124c0-32 18-40 42-40s42 8 42 40z" fill="${s.c}"/><path d="M42 70h16v18q-8 7-16 0z" fill="#d99a80"/><ellipse cx="50" cy="50" rx="21" ry="26" fill="#f6cdb4"/><path d="M50 24a21 26 0 0 1 0 52q12-26 0-52" fill="#e5b096"/><g fill="#2b0a14"><circle cx="42" cy="50" r="2.4"/><circle cx="58" cy="50" r="2.4"/></g><path d="M44 65q6 4 12 0" stroke="#a02a1c" stroke-width="3" fill="none"/>${s.a}${s.b}</svg>`;
+
+const C=[
+{k:'pro',s:'Prologo',when:'Aperitivo',min:15,h:'Cent’anni stanotte',
+ story:`<p>31 dicembre 1926. Al Grand Hotel Aurora nevica da due giorni. In salone quaranta ospiti alzano i calici mentre la torre batte la mezzanotte. Dieci, undici, dodici. E poi tredici.</p><p>Alle 00:10 trovano il padrone di casa, Ottavio Valdemarin, morto nella stanza dell’orologio. L’orologio che ha in tasca è rotto e fermo alle 23:50. Ma a quell’ora le sette persone che potevano entrare nella torre erano tutte in salone, sotto gli occhi di tutti.</p><p>Il caso fu chiuso senza un colpevole. Il notaio ha conservato le carte per cent’anni esatti. Stanotte, a mezzanotte, andranno bruciate.</p>`,
+ th:'Le sette deposizioni',trial:`<p>Aprite il messaggio che avete ricevuto. A turno, presentate il vostro sospettato e raccontate che cosa ha dichiarato, con parole vostre. Tenete il telefono a portata di mano: vorrete ricontrollare gli orari.</p><ul><li><b>Sei dicono tutta la verità.</b> Uno solo mente, e mente su dove si trovava.</li><li>Chi ha ucciso ha agito da solo.</li><li>Ognuno ha in tasca un frammento di carta strappata. Per ora tenetelo per voi.</li></ul>`,bell:1,
+ q:'Se tutti erano in salone alle 23:50, come può essere stato uno dei sette?'},
+{k:'stanza',s:'La stanza',when:'Antipasto',min:10,h:'La stanza dell’orologio',sec:45,
+ story:`<p>L’archivio contiene una sola immagine della scena del delitto, ripresa pochi minuti dopo il ritrovamento. La lastra è fragile: la luce la rovina. Potete guardarla per quarantacinque secondi, poi mai più.</p>`,
+ th:'Quarantacinque secondi',trial:`<p>Dividetevi l’immagine prima di cominciare: chi guarda a sinistra, chi a destra, chi conta. Poi rispondete insieme, una domanda a testa. Servono almeno cinque risposte giuste su sette.</p>`,scene:1,
+ qs:[['Quanti bicchierini ci sono sul tavolo?','Due.'],['Che ora segna l’orologio da tasca?','Le 23:50, cioè mezzanotte meno dieci.'],['Quante candele sono accese?','Due su tre.'],['Che animale c’è, e dove?','Un gatto nero, sulla trave.'],['Quanti pioli ha la scala?','Sei.'],['Di che colore è l’oliatore?','Giallo.'],['Che simbolo c’è sull’etichetta della bottiglia?','Una stella.']],
+ ct:'L’arma',clue:`<p>Verbale della gendarmeria: la vittima è stata colpita con la manovella dell’orologio. È di ferro e pesa dodici chili. Per sollevarla e usarla servono due braccia sane.</p>`,
+ q:'Chi non avrebbe potuto sollevarla?',hint:'Riascoltate la deposizione di Livia: parla di qualcuno che a cena aveva bisogno di aiuto.'},
+{k:'gusto',s:'I bicchierini',when:'Primo',min:10,h:'I due bicchierini',sec:180,
+ story:`<p>Sul tavolo della torre c’erano due bicchierini, vuoti tutti e due. Ottavio aveva brindato con chi stava per ucciderlo. Il chimico della gendarmeria si affidò all’unico strumento che aveva sotto mano: la lingua.</p>`,
+ th:'Assaggio al buio',trial:`<p>Due di voi si bendano e assaggiano. Una persona prepara e porge i cinque assaggi, uno alla volta. Gli altri quattro possono aiutare, ma ciascuno ha <b>una sola parola</b> da spendere in tutta la prova.</p><p>Servono almeno quattro sapori indovinati su cinque, in tre minuti. Prima di iniziare, controllate le allergie.</p>`,
+ ct:'Il liquore',clue:`<p>Referto: entrambi i bicchierini contenevano liquore all’anice, molto forte. Ed entrambi sono stati bevuti fino in fondo: uno da Ottavio, l’altro da chi lo ha ucciso.</p>`,
+ q:'Chi non avrebbe mai bevuto quel bicchierino?',hint:'Ines conosce le abitudini di tutti. Rileggete che cosa dice della signorina Livia.'},
+{k:'carta',s:'Il biglietto',when:'Tra primo e secondo',min:5,h:'Il biglietto strappato',sec:120,
+ story:`<p>Nel camino della torre c’erano sette pezzetti di carta. Qualcuno aveva strappato un biglietto e non aveva fatto in tempo a bruciarlo. I sette pezzi sono passati di mano in mano per cent’anni. Adesso li avete voi.</p>`,
+ th:'In fila, in silenzio',trial:`<p>Ognuno copi il proprio frammento su un foglio, a lettere grandi. Quando parte il tempo, alzatevi e mettetevi in fila in modo che il messaggio abbia senso. <b>Nessuno può parlare</b> né toccare il foglio di un altro. Avete due minuti.</p>`,
+ ct:'Il messaggio',clue:`<p><b>«Vieni su alla torre alle undici e un quarto. Da solo. Tu sai che cosa devi ridarmi.»</b></p><p>Va bene anche se avete messo le frasi in un altro ordine. Il biglietto era indirizzato a Ottavio. L’inchiostro è comune, ma il modo di rivolgersi a lui no.</p>`,
+ q:'Chi parlava così a Ottavio? E perché vedersi alle 23:15, se è morto alle 23:50?',hint:'Il biglietto dà del tu. Elvira ha elencato le quattro persone che potevano farlo.'},
+{k:'treno',s:'Il telegrafo',when:'Secondo',min:15,h:'Il telegrafo guasto',sec:45,
+ story:`<p>La notte del delitto il capostazione mandò un telegramma all’albergo. Il telegrafista era sbronzo, la linea gelata, e il messaggio finì in archivio senza che nessuno lo capisse. Vediamo se voi sapete trasmettere meglio.</p>`,
+ th:'Disegna, scrivi, disegna',trial:`<p>La settima persona cronometra e legge la frase finale. Le altre sei formano la linea:</p><ol><li>La prima legge la frase segreta, mentre gli altri chiudono gli occhi, e la <b>disegna</b>.</li><li>La seconda vede solo il disegno e <b>scrive</b> una frase.</li><li>La terza vede solo la frase e la disegna. E così via, alternando, fino alla sesta.</li></ol><p>Quarantacinque secondi a testa. La linea regge se arrivano almeno due elementi su quattro.</p>`,
+ deck:['Un colonnello in pigiama insegue una gallina sulla neve','Un fantasma ruba il panettone a un cameriere in bicicletta','Una cantante sugli sci saluta un pinguino con l’ombrello'],dl:'Mostra la frase alla prima persona',
+ ct:'Il telegramma del capostazione',clue:`<p>«Treno della notte passato ore 23:15. In perfetto orario. Come sempre.»</p><p>Sul retro, a matita, l’appunto del parroco: «Fuochi in paese accesi a mezzanotte in punto, al suono delle nostre campane».</p>`,
+ q:'Che cosa avete sentito raccontare di quel treno e di quei fuochi?',hint:'Confrontate gli orari del telegramma con quelli dichiarati dal colonnello e da Elvira.'},
+{k:'tredici',s:'I rintocchi',when:'Prima del dolce',min:5,cut:1,h:'Tredici',sec:240,
+ story:`<p>Dodici rintocchi sono la mezzanotte. Tredici sono un errore, e quell’orologio non ne aveva mai commessi. Per trent’anni nessuno in paese ha voluto parlarne.</p>`,
+ th:'Contate fino a tredici',trial:`<p>Tutti a occhi chiusi. Dovete contare da uno a tredici, un numero per volta, senza decidere chi parla e senza seguire un giro. Se due persone parlano insieme, si ricomincia da uno. Nessuno può dire due numeri di fila.</p><p>Avete quattro minuti e tutti i tentativi che volete.</p>`,
+ ct:'La perizia dell’orologiaio',clue:`<p>«Il meccanismo è sano. Il rintocco in più ha una sola spiegazione: qualcuno ha spostato le lancette a mano, senza fermare la suoneria. È successo dopo la regolazione delle otto di sera.»</p>`,
+ q:'Quando è stato spostato? Chi era già in albergo?',hint:'Alle 20:00 l’orologio era giusto. Quando il treno delle 23:15 fischiò, era già sbagliato.'},
+{k:'muto',s:'Il testimone',when:'Dolce',min:10,cut:1,h:'Il testimone muto',sec:120,
+ story:`<p>Quella notte un ragazzo di bottega vide qualcosa nella torre. Per lo spavento perse la voce, e la gendarmeria non ebbe la pazienza di capirlo a gesti. Voi avrete più pazienza.</p>`,
+ th:'Sei parole in due minuti',trial:`<p>Una persona guarda la parola, mentre gli altri chiudono gli occhi, e la mima. Quando viene indovinata, tocca a chi siede a sinistra con una parola nuova. Si può passare una volta sola. Servono sei parole.</p>`,
+ deck:['Valzer','Spazzaneve','Orologio a cucù','Lenticchie','Sonnambulo','Slitta','Fuochi d’artificio','Prestigiatore','Valigia troppo piena','Fantasma','Telescopio','Maggiordomo','Cotechino','Mal di denti','Direttore d’orchestra','Pattinaggio'],dl:'Mostra una parola',
+ ct:'La lettera nascosta',clue:`<p>Il ragazzo indicava una fessura nel muro. Dentro c’era una lettera dell’università, indirizzata a Ottavio. Il nome è bruciato, il resto si legge:</p><p>«In risposta alla Vostra: la persona di cui chiedete notizie <b>non ha mai conseguito il titolo di cui si fregia</b>».</p>`,
+ q:'Chi, tra i sette, si presenta con un titolo?',hint:'Ci sono un dottore, un professore e un colonnello. Quale dei tre resiste agli altri indizi?'},
+{k:'fine',s:'Finale',when:'Verso le 23:15',min:20,h:'Chi ha fermato il tempo'}];
+
+const HINT=['Tre fatti parlano di ore: il treno, i fuochi, l’orologio rotto. Solo i primi due furono annotati guardando un orologio dell’albergo.','L’albergo era indietro di venti minuti. L’orologio da tasca segnava l’ora vera: togliete venti minuti e avrete l’ora della morte secondo l’albergo.','Ottavio è morto durante il concerto. Escludete chi era sul palco, chi aveva un braccio solo, chi non beve anice e chi gli dava del voi. Ne restano due.','Alle 22:55 l’orologio era già stato spostato. Chi non era ancora arrivato non può averlo toccato.'];
+
+const fresh=()=>({c:0,done:{},out:{},hints:0,sh:[],time:1430,okTime:false,won:false,dk:{}});
+let st=fresh();const KEY='rintocco-1';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const keys=()=>Object.values(st.done).filter(x=>x==='ok').length;
+
+/* suono */
+let ac=null;
+function bell(n,gap=1.7){stopBell();const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=new A();const a=ac;a.resume&&a.resume();for(let i=0;i<n;i++)[[1,.5,3],[2,.28,2.2],[2.76,.18,1.4],[5.4,.07,.7]].forEach(([m,g,d])=>{const o=a.createOscillator(),v=a.createGain(),t=a.currentTime+.05+i*gap;o.frequency.value=174*m;v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(g*.5,t+.01);v.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(v).connect(a.destination);o.start(t);o.stop(t+d)})}
+function stopBell(){try{ac&&ac.close()}catch(e){}ac=null}
+
+/* timer */
+let tm={left:0,end:0,id:0,full:0};
+const mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function tset(s){clearInterval(tm.id);tm={left:s,end:0,id:0,full:s}}
+function tdraw(){const e=$('clk');if(e){e.textContent=mmss(tm.left);$('tgo').textContent=tm.id?'Pausa':tm.left===0?'Ricomincia':tm.left<tm.full?'Riprendi':'Avvia il tempo'}}
+function ttog(){if(tm.id){clearInterval(tm.id);tm.id=0}else{if(!tm.left)tm.left=tm.full;tm.end=Date.now()+tm.left*1000;tm.id=setInterval(()=>{tm.left=Math.max(0,Math.ceil((tm.end-Date.now())/1000));if(!tm.left){clearInterval(tm.id);tm.id=0;bell(1)}tdraw()},200)}tdraw()}
+
+/* scena del delitto */
+const roomSVG=`<svg viewBox="0 -24 800 504" role="img" aria-label="La stanza dell'orologio"><path fill="#6b2438" d="M0-24h800v384H0z"/><path fill="#8c4a3c" d="M0 360h800v120H0z"/><path d="M0 395h800M0 435h800M120 360l-40 120M330 360l-14 120M540 360l14 120M700 360l40 120" stroke="#6b3329" stroke-width="3"/>
+<path fill="#3f1220" d="M0 40h800v26H0z"/><path fill="#5a1c2f" d="M0 40h800v8H0z"/>
+<path fill="#2b0a14" d="M40 110h120v150H40z"/><path fill="#4b3560" d="M50 120h100v130H50z"/><path d="M100 120v130M50 185h100" stroke="#2b0a14" stroke-width="6"/><g fill="#fff"><circle cx="66" cy="140" r="4"/><circle cx="86" cy="168" r="3"/><circle cx="120" cy="150" r="4"/><circle cx="138" cy="205" r="4"/><circle cx="72" cy="222" r="4"/><circle cx="118" cy="232" r="3"/></g><path fill="#fff1ea" d="M50 240q25-10 50 0t50 0v10H50z"/>
+<circle cx="400" cy="205" r="132" fill="#2b0a14"/><circle cx="400" cy="205" r="120" fill="#ffe7c4"/><g stroke="#7a4a3c" stroke-width="7">${[...Array(12)].map((_,i)=>`<path d="M400 95v16" transform="rotate(${i*30} 400 205)"/>`).join('')}</g>
+<g fill="#a5643e"><circle cx="370" cy="225" r="52"/>${[...Array(12)].map((_,i)=>`<path d="M363 165h14v16h-14z" transform="rotate(${i*30} 370 225)"/>`).join('')}</g><circle cx="370" cy="225" r="34" fill="#ffe7c4"/><path d="M370 190v70M335 225h70" stroke="#a5643e" stroke-width="9"/>
+<g fill="#7a3f2c"><circle cx="446" cy="166" r="34"/>${[...Array(10)].map((_,i)=>`<path d="M440 124h12v14h-12z" transform="rotate(${i*36} 446 166)"/>`).join('')}</g><circle cx="446" cy="166" r="11" fill="#ffe7c4"/>
+<g stroke="#d9a066" stroke-width="10" stroke-linecap="round"><path d="M660 70 625 380M740 70l25 310"/></g><g stroke="#d9a066" stroke-width="8">${[110,155,200,245,290,335].map(y=>`<path d="M${660-(y-70)*.113} ${y}H${740+(y-70)*.081}"/>`).join('')}</g>
+<g fill="#120308"><ellipse cx="560" cy="24" rx="34" ry="17"/><circle cx="592" cy="13" r="13"/><path d="m582 6 2-14 9 10zM594 2l9-9 1 14z"/><path d="M530 28q-26 14-18 46" fill="none" stroke="#120308" stroke-width="7" stroke-linecap="round"/></g><g fill="#ffd257"><circle cx="588" cy="12" r="2.6"/><circle cx="598" cy="12" r="2.6"/></g>
+<path fill="#4a1a12" d="M60 316h200v14H60zM76 330h12v80H76zM232 330h12v80h-12z"/>
+<path fill="#4f8a7c" d="M100 316v-46q0-8 8-12v-24h12v24q8 4 8 12v46z"/><path fill="#fff1dc" d="M101 278h26v28h-26z"/><path fill="#c23a2b" d="m114 281 3.2 7 7.6.8-5.700 5.100 1.700 7.500-6.800-4-6.800 4 1.700-7.500-5.700-5.100 7.600-.8z"/>
+<g fill="#ffe9df" opacity=".85"><path d="M142 292h16l-4 14h-8zM148 306h4v7h-4zM143 313h14v3h-14zM166 292h16l-4 14h-8zM172 306h4v7h-4zM167 313h14v3h-14z"/></g>
+<g><path fill="#c98d4b" d="M216 312h28v4h-28zM227 288h6v26h-6zM204 284h52v5h-52z"/><path fill="#fff1dc" d="M204 256h8v28h-8zM226 250h8v34h-8zM248 262h8v22h-8z"/><path fill="#ffb03a" d="M208 238q9 12 0 18-9-6 0-18zM230 232q9 12 0 18-9-6 0-18z"/><path d="M252 260q-6-8 2-14t0-14" fill="none" stroke="#c9b4b4" stroke-width="3"/></g>
+<path d="M330 440h110v-34h50" fill="none" stroke="#1c1418" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/><path d="M330 436h108" stroke="#6d5a60" stroke-width="4"/>
+<g><path d="M572 398q26-24 44 4" fill="none" stroke="#e8c37a" stroke-width="4" stroke-dasharray="5 4"/><circle cx="556" cy="424" r="36" fill="#d9a441"/><circle cx="556" cy="424" r="29" fill="#fffaf0"/><path d="M553 381h7v9h-7z" fill="#d9a441"/><g stroke="#2b0a14" stroke-width="2">${[...Array(12)].map((_,i)=>`<path d="M556 398v5" transform="rotate(${i*30} 556 424)"/>`).join('')}</g><path d="M556 424v-14" stroke="#2b0a14" stroke-width="5" stroke-linecap="round" transform="rotate(355 556 424)"/><path d="M556 424v-23" stroke="#c23a2b" stroke-width="3" stroke-linecap="round" transform="rotate(300 556 424)"/><path d="m556 424 14 8 8 14M570 432l12-6M556 424l2 14-10 12" stroke="#8a7a72" stroke-width="1.500" fill="none"/></g>
+<path fill="#f2c230" d="M676 462v-30q0-12 18-12t18 12v30z"/><path d="m708 428 34-22" stroke="#f2c230" stroke-width="6" stroke-linecap="round"/><path fill="#c7961a" d="M700 421q12 3 12 11v30h-12z"/></svg>`;
+let sid=0;
+function showScene(){let n=45;const b=$('scene');b.innerHTML=roomSVG+'<p id="sct"></p>';b.hidden=false;const end=Date.now()+n*1000,d=()=>{n=Math.max(0,Math.ceil((end-Date.now())/1000));$('sct').textContent=n+' secondi';if(!n){clearInterval(sid);b.hidden=true;b.innerHTML='';bell(1);st.dk.scene=1;save();draw(1)}};clearInterval(sid);d();sid=setInterval(d,250)}
+
+const board=()=>S.map(s=>`<button class="sus" data-s="${s.id}" aria-pressed="${!!st.out[s.id]}">${face(s)}<span><b>${s.n}</b><span>${s.r}</span></span></button>`).join('');
+const clueCard=c=>`<div class="paper"><h3>${c.ct}</h3>${c.clue}</div>`;
+const hhmm=m=>String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+
+function draw(keep){
+ $('steps').innerHTML=C.map((c,i)=>`<button data-go="${i}" ${i===st.c?'aria-current="step"':''}>${c.s}${st.done[c.k]&&i!==st.c?' ✓':''}</button>`).join('');
+ const c=C[st.c],d=st.done[c.k];let h;
+ if(c.k==='fine')h=finale();
+ else{
+  const mid=c.bell?`<div class="row"><button id="b13">Ascolta quella mezzanotte</button><button id="bst">Ferma</button></div>`:'';
+  const act=d?'':c.clue?`<div class="row"><button class="go" data-d="ok">Prova superata</button><button data-d="ko">Non superata</button><button data-d="skip">Salta la prova</button></div>`:'';
+  h=`<h2>${c.h}</h2><div class="play"><div><div class="story">${c.story}</div>${mid}</div><div class="trial"><h3>${c.th}</h3>${c.trial}
+  ${c.scene?`<div class="row"><button class="go" id="see" ${d||st.dk.scene?'disabled':''}>${st.dk.scene?'Lastra rovinata':'Mostra la scena'}</button></div>${st.dk.scene||d?`<ol>${c.qs.map(q=>`<li>${q[0]}</li>`).join('')}</ol><details><summary>Controllate le risposte</summary><ol>${c.qs.map(q=>`<li>${q[1]}</li>`).join('')}</ol></details>`:''}`:''}
+  ${c.sec&&!c.scene&&!d?`<div class="clock" id="clk" role="timer"></div><div class="row"><button id="tgo"></button><button id="trs">Azzera</button></div>`:''}
+  ${c.deck&&!d?`<div id="dk"></div><button id="dks">${c.dl}</button>`:''}${act}</div></div>
+  ${c.k==='pro'?`<h3 style="margin-top:34px">I sette sospettati</h3><p class="small">Li ritrovate sempre nel taccuino.</p><div class="board">${board()}</div>`:''}
+  ${d&&c.clue?`<div class="clue" id="clue">${clueCard(c)}</div>`:''}
+  ${(d||!c.clue)?`<h3 style="margin-top:28px">Parlatene</h3><p class="story">${c.q}</p>${c.hint?`<details><summary>Serve una spinta</summary><p>${c.hint}</p></details>`:''}`:''}
+  <div class="row foot"><button id="jump">Vai al finale</button><button class="${d||!c.clue?'go':''}" id="next">${d||!c.clue?'Prossimo capitolo':'Avanti senza giocarla'}</button></div>`}
+ $('stage').innerHTML=h;if(!keep)scrollTo(0,0);
+ if($('clk'))tdraw();
+ $('b1').innerHTML=board();
+ const got=C.filter(c=>c.clue&&st.done[c.k]);
+ $('ev').innerHTML=(st.done.pro||st.c>0?`<div class="paper"><h3>I fatti</h3><p>Ottavio trovato morto alle 00:10. Orologio da tasca fermo alle 23:50. Dalle 23:45 tutti e sette in salone. La torre ha battuto tredici volte.</p></div>`:'')+got.map(clueCard).join('')||'<p>Ancora nessuno. Arriveranno durante la cena.</p>';
+}
+function dial(m){const hr=(m/60%12)*30,mi=m%60*6;return `<svg viewBox="0 0 200 200" style="width:min(100%,300px);display:block" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#7a2038"/><circle cx="100" cy="100" r="86" fill="#fff1dc"/><g stroke="#4a0f22" stroke-width="5">${[...Array(12)].map((_,i)=>`<path d="M100 22v12" transform="rotate(${i*30} 100 100)"/>`).join('')}</g><path d="M100 100V56" stroke="#2b0a14" stroke-width="10" stroke-linecap="round" transform="rotate(${hr} 100 100)"/><path d="M100 100V32" stroke="#e2492e" stroke-width="6" stroke-linecap="round" transform="rotate(${mi} 100 100)"/><circle cx="100" cy="100" r="8" fill="#2b0a14"/></svg>`}
+let msg='';
+const nextHint=()=>(st.okTime?[2,3]:[0,1]).find(i=>!st.sh.includes(i))??-1;
+function finale(){
+ if(st.won)return `<h2>Caso risolto</h2><div class="play"><div class="story"><p>Il dottor Guido Ferrante non era un dottore. Ottavio lo aveva scoperto, e aveva la prova. Così Ferrante spostò indietro di venti minuti l’orologio che comandava tutto l’albergo e lo attirò nella torre durante il concerto.</p><p>Brindarono. Lo colpì. Poi ruppe l’orologio da tasca, che segnava l’ora vera: le 23:50. Scese, si mescolò agli ospiti e aspettò che quell’ora arrivasse anche in salone. Fu lui a visitare il corpo, e lui a scrivere l’ora della morte. Un alibi perfetto, firmato dall’assassino.</p><p>Non aveva previsto il tredicesimo rintocco.</p></div><div class="paper"><h3>L’ultima carta del notaio</h3><p>Registro delle riparazioni, 2 novembre 1926: «Biblioteca. Canna fumaria murata. Camino <b>inutilizzabile</b> fino a primavera».</p><p>Ferrante aveva dichiarato di leggere accanto al camino acceso. Era l’unica bugia della sua deposizione.</p></div></div><h3 style="margin-top:34px">Ora aprite la scatola</h3><p class="story">Quello che c’è dentro è vostro. Alla salute di Ottavio, e buon anno.</p><div class="row"><button class="go" id="b12">Dodici rintocchi, stavolta giusti</button><button id="bst">Ferma</button><a class="btn" href="#soluzione">Rivedete tutto il caso</a></div>`;
+ const free=keys()-st.hints,help=`<details ${st.hints?'open':''}><summary>Aiuti dell’archivio: ${Math.max(0,free)} ${free===1?'chiave':'chiavi'} da spendere</summary>${HINT.filter((x,i)=>st.sh.includes(i)&&(i>1)===st.okTime).map(x=>`<p>${x}</p>`).join('')}${nextHint()>=0?`<button id="hint">${free>0?'Spendi una chiave':'Chiedi aiuto con un pegno a scelta'}</button>`:''}</details>`;
+ const miss=C.filter(c=>c.clue&&!st.done[c.k]).length,m=msg?`<p role="status" class="paper">${msg}</p>`:'';
+ return `<h2>Chi ha fermato il tempo</h2>${miss?`<div class="row"><span>Mancano ancora ${miss===1?'un indizio':miss+' indizi'}.</span><button id="all">Consegna gli indizi mancanti</button></div>`:''}`+(!st.okTime?`<div class="play"><div><div class="story"><p>Avete tutto quello che serve. Prima domanda: quando Ottavio morì, <b>che ora segnavano gli orologi dell’albergo?</b></p><p>Mettete insieme il treno, i fuochi e l’orologio da tasca. Poi spostate le lancette.</p></div>${help}</div><div class="trial">${dial(st.time)}<div class="clock">${hhmm(st.time)}</div><div class="row"><button data-t="-5">Indietro di 5 minuti</button><button data-t="5">Avanti di 5 minuti</button></div><button class="go" id="chk">È questa l’ora</button>${m?'<div style="height:14px"></div>'+m:''}</div></div>`
+ :`<div class="story"><p><b>Le 23:30.</b> L’albergo era indietro di venti minuti, e in quel momento nessuno era ancora in salone per il brindisi. Tutti gli alibi vanno rifatti.</p><p>Escludete i sospettati uno alla volta, spiegando ogni volta il perché. Quando ne resta uno, accusatelo.</p></div>${help}<div class="board">${board()}</div>${m}${(()=>{const l=S.filter(s=>!st.out[s.id]);return l.length===1?`<button class="go" id="acc">Accusiamo: ${l[0].n}</button>`:`<p class="small">${l.length?`Ne restano ${l.length}.`:'Li avete esclusi tutti. Qualcuno deve rientrare.'}</p>`})()}`)}
+function giveAll(){C.forEach(c=>{if(c.clue&&!st.done[c.k])st.done[c.k]='skip'})}
+function go(i){st.c=i;msg='';tset(C[i].sec||0);clearInterval(sid);save();draw()}
+
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=C[st.c],D=b.dataset;
+ if(D.go)return go(+D.go);
+ if(D.s){st.out[D.s]=!st.out[D.s];msg='';save();const f=D.s,p=b.parentNode.id;draw(1);const q=document.querySelector((p==='b1'?'#b1 ':'#stage ')+`[data-s="${f}"]`);q&&q.focus({preventScroll:true});return}
+ if(D.d){st.done[c.k]=D.d;clearInterval(tm.id);tm.id=0;save();draw(1);$('clue').scrollIntoView({block:'center'});return}
+ if(D.t){st.time=Math.min(1465,Math.max(1375,st.time+ +D.t));msg='';save();return draw(1)}
+ if(D.copy||D.read){const s=S.find(x=>x.id===(D.copy||D.read)),t=letter(s);if(D.read)return peek(s,t);const ok=()=>{b.textContent='Copiato';setTimeout(()=>b.textContent='Copia',2500)};try{navigator.clipboard.writeText(t).then(ok,()=>peek(s,t))}catch(x){peek(s,t)}return}
+ switch(b.id){
+ case'b13':return bell(13);case'b12':return bell(12);case'bst':return stopBell();case'see':return showScene();
+ case'tgo':return ttog();case'trs':tset(c.sec);return tdraw();
+ case'dks':{const k=c.k;if($('dk').innerHTML){$('dk').innerHTML='';b.textContent=c.dl}else{const i=st.dk[k]||0;$('dk').innerHTML=`<div class="secret">${c.deck[i%c.deck.length]}</div>`;st.dk[k]=i+1;save();b.textContent='Nascondi'}return}
+ case'next':if(c.clue&&!st.done[c.k]){st.done[c.k]='skip';save();draw(1);$('clue').scrollIntoView({block:'center'});return}st.done[c.k]=st.done[c.k]||'read';return go(st.c+1);
+ case'jump':giveAll();return go(C.length-1);
+ case'all':giveAll();save();return location.hash='taccuino';
+ case'hint':st.sh.push(nextHint());st.hints++;save();return draw(1);
+ case'chk':if(st.time===1410){st.okTime=true;msg='';save();return draw()}msg=st.time===1430?'Le 23:50 sono l’ora dell’orologio da tasca. Ma gli orologi dell’albergo segnavano la stessa cosa?':'Non torna con il treno e con i fuochi. Riprovate.';return draw(1);
+ case'acc':{const s=S.find(x=>!st.out[x.id]);if(s.id==='guido'){st.won=true;save();draw();return bell(1)}msg=`Il notaio scuote la testa. ${s.no} Tutti i sospettati tornano in gioco: ripartite da qui.`;st.out={};save();return draw(1)}
+ case'pclose':$('peek').hidden=true;$('ptext').value='';return;
+ case'open':$('lock').hidden=true;$('sol').hidden=false;return;
+ case'reset':if(b.dataset.sure){st=fresh();delete b.dataset.sure;b.textContent='Azzera la partita';$('rmsg').textContent='Partita azzerata.';save();tset(0);draw(1)}else{b.dataset.sure=1;b.textContent='Tocca ancora per confermare'}return}
+});
+const letter=s=>`IL TREDICESIMO RINTOCCO\nGrand Hotel Aurora, 31 dicembre 1926\n\nQuesta è la deposizione di ${s.n.toUpperCase()}. A tavola la racconterai agli altri con parole tue. Non anticipare nulla prima della cena.\n\n«${s.t}»\n\nHai anche un frammento di carta strappata. Tienilo segreto finché la storia non lo chiede:\n${s.f}`;
+function peek(s,t){$('plab').textContent=s.n;$('ptext').value=t;$('peek').hidden=false;$('ptext').focus();$('ptext').select()}
+$('send').innerHTML=S.map(s=>`<div><b>${s.n}</b><span style="display:flex;gap:8px;flex:none"><button data-copy="${s.id}" aria-label="Copia la deposizione di ${s.n}">Copia</button><button data-read="${s.id}" aria-label="Apri la deposizione di ${s.n}">Apri</button></span></div>`).join('');
+$('plan').innerHTML=C.map(c=>`<div class="${c.cut?'cut':''}"><span>${c.when}</span><span><i style="width:${c.min*5}%">${c.h}, ${c.min} min</i></span></div>`).join('');
+$('tl').innerHTML='<div><b>Albergo</b><b>Ora vera</b><span></span></div>'+[['22:55','23:15','Fischia il treno della notte'],['23:05','23:25','Arriva Tancredi'],['23:15','23:35','Appuntamento nella torre'],['23:30','23:50','Muore Ottavio, si rompe l’orologio da tasca'],['23:40','00:00','Fuochi in paese'],['23:45','00:05','Tutti e sette in salone'],['00:00','00:20','Brindisi e tredici rintocchi'],['00:10','00:30','Il ritrovamento']].map(r=>`<div><b>${r[0]}</b><b>${r[1]}</b><span>${r[2]}</span></div>`).join('');
+$('why').innerHTML=S.filter(s=>s.no).map(s=>`<div>${s.no}</div>`).join('');
+const V=['inizio','prepara','gioco','taccuino','soluzione'];
+function route(){const h=V.includes(location.hash.slice(1))?location.hash.slice(1):'inizio';V.forEach(v=>$('v-'+v).hidden=v!==h);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(h!=='soluzione'){$('lock').hidden=false;$('sol').hidden=true}scrollTo(0,0)}
+addEventListener('hashchange',route);
+const start=d=>{let o=d&&d.st;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(o&&typeof o.c==='number'&&C[o.c])st={...fresh(),...o};tset(C[st.c].sec||0);draw(1);route()};
+window.claude?.hot?.snapshot?.(()=>({st}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}</script></body></html>
