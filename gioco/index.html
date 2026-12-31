@@ -4,7 +4,7 @@
 <title>Il tredicesimo rintocco</title>
 <meta name="claude:search" content="Gioco giallo collaborativo per una cena di Capodanno in 7 persone, ambientato in un grand hotel innevato nel 1926. Si apre su uno schermo: capitoli da leggere, prove a tavola con timer, indizi, taccuino dei sospettati e finale. Include preparazione e soluzione. Grafica art déco bordeaux e rosa. Simile a una cena con delitto o a una escape room casalinga.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Alegreya+Sans:wght@400;500;700;800&family=Special+Elite&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#3a0d1e;--deep:#28070f;--up:#54172c;--ink:#fbeae0;--soft:#eebfae;--hot:#ff7657;--paper:#f8e4d6;--dark:#2b0a14}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
@@ -24,7 +24,7 @@ details{border-top:1px solid #8d4a5e;padding:4px 0}summary{cursor:pointer;font-w
 .small{font-size:.86em;color:var(--soft)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
-<nav aria-label="Sezioni"><a href="#inizio">Inizio</a><a href="#prepara">Prepara</a><a href="#gioco">Gioca</a><a href="#taccuino">Taccuino</a><a href="#soluzione">Soluzione</a></nav>
+<nav aria-label="Sezioni"><a href="#inizio">Inizio</a><a href="#prepara">Prepara</a><a href="#fascicoli">Fascicoli</a><a href="#gioco">Gioca</a><a href="#taccuino">Taccuino</a><a href="#soluzione">Soluzione</a></nav>
 
 <section class="v" id="v-inizio">
 <style>
@@ -60,7 +60,7 @@ details{border-top:1px solid #8d4a5e;padding:4px 0}summary{cursor:pointer;font-w
 <style>
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 5vw;margin-bottom:38px}
 .send{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px;margin:16px 0}
-.send div{background:var(--up);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:3px}.send button{padding:8px 14px;min-height:44px;flex:none}
+.send div{background:var(--up);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:3px;flex-wrap:wrap}.send button{padding:8px 14px;min-height:44px;flex:none}
 textarea{width:100%;height:220px;font:16px/1.4 "Alegreya Sans",sans-serif;padding:12px;background:var(--paper);color:var(--dark);border:0}
 .plan div{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 16px;padding:9px 0;border-top:1px solid #8d4a5e;align-items:center}.plan b{font-weight:700}
 .plan i{display:block;font-style:normal;background:var(--soft);color:var(--dark);padding:5px 10px;font-weight:700;border-radius:2px;white-space:nowrap;min-width:max-content}@media(max-width:600px){.plan div{grid-template-columns:minmax(0,1fr)}.plan i{white-space:normal;min-width:min(100%,15em)}}.plan .cut i{background:none;box-shadow:inset 0 0 0 2px var(--soft);color:var(--ink)}
@@ -70,7 +70,7 @@ textarea{width:100%;height:220px;font:16px/1.4 "Alegreya Sans",sans-serif;paddin
 <div class="two"><div><h3>Che cosa serve</h3><ul><li>Uno schermo con questa pagina aperta: tv, portatile o tablet.</li><li>Una decina di fogli bianchi e qualche penna.</li><li>Due sciarpe o tovaglioli per bendare gli occhi.</li><li>Una bevanda misteriosa: una sola, con almeno cinque ingredienti riconoscibili. Per esempio succo di mela, cannella, miele, limone e zenzero. La prepara una persona prima di cena, senza dire che cosa contiene. Chiedi prima se ci sono allergie.</li><li>Due bicchieri per chi assaggia.</li><li>Una scatola chiusa con dentro la bottiglia di mezzanotte, o un dolce. Si apre solo a caso risolto.</li></ul></div>
 <div><h3>Come funziona</h3><ul><li>Siete un’unica squadra: nessuno di voi è l’assassino.</li><li>Ognuno riceve la deposizione di un sospettato del 1926 e la racconta agli altri a parole sue.</li><li>Fra una portata e l’altra c’è una prova. Superata, fallita o saltata, l’indizio arriva sempre.</li><li>Ogni prova superata vale una chiave: nel finale si spende per avere un aiuto.</li><li>Chi legge ad alta voce cambia a ogni capitolo.</li></ul></div></div>
 <h3>Manda le sette deposizioni</h3>
-<p>Copia ogni messaggio e invialo in privato a una persona, senza leggerlo. Tieni l’ultimo per te. In alternativa, a tavola passate il telefono e ognuno apre solo il proprio.</p>
+<p>Copia ogni messaggio e invialo in privato a una persona, senza leggerlo. Tieni l’ultimo per te. Se questa pagina è pubblicata su un sito, con «Link» mandi invece il fascicolo illustrato. In alternativa, a tavola passate il telefono e ognuno apre solo il proprio nella sezione <a href="#fascicoli">Fascicoli</a>.</p>
 <div class="send" id="send"></div><div id="peek" hidden><label for="ptext" id="plab"></label><textarea id="ptext" readonly></textarea><button id="pclose">Chiudi e nascondi</button></div>
 <h3 style="margin-top:38px">Il ritmo della serata</h3>
 <p>Tra un’ora e 35 e due ore e 5 di gioco, oltre al tempo per mangiare. Sono stime. Le prove con il bordo vuoto sono le prime da tagliare: in una serata normale giocatene una sola delle due.</p>
@@ -109,6 +109,47 @@ textarea{width:100%;height:220px;font:16px/1.4 "Alegreya Sans",sans-serif;paddin
 <h3>I due orari della notte</h3><div class="tl" id="tl"></div><h3>Perché gli altri sono innocenti</h3><div class="why" id="why"></div>
 <h3 style="margin-top:34px">Come si arriva alla soluzione</h3><ol><li>Il treno delle 23:15 fischia alle 22:55 e i fuochi di mezzanotte partono alle 23:40: l’albergo è indietro di venti minuti.</li><li>L’orologio da tasca era giusto, quindi Ottavio è morto alle 23:30 dell’albergo, durante il concerto.</li><li>A quell’ora l’alibi del brindisi non vale più. Contano le due mani, l’anice, il «tu» e la presenza in albergo prima delle 22:55.</li><li>La lettera sul titolo falso riguarda solo il dottore, il professore o il colonnello, e indica un movente.</li><li>Alle 23:30 l’assassino era nella torre, ma tutti dichiarano di essere altrove: è lui l’unico che mente. La canna fumaria della biblioteca era murata da novembre, quindi il camino di Ferrante non poteva tirare a meraviglia. Il bugiardo è lui.</li></ol></div>
 </div></section>
+<section class="v band" id="v-fascicoli" hidden>
+<style>
+body.solo nav{display:none}
+#v-fascicoli{min-height:calc(100svh - 50px);background:radial-gradient(120% 80% at 50% 0,#4a1a1c,#1d070b 75%)}
+body.solo #v-fascicoli{min-height:100svh}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:30px 18px;margin-top:34px}
+.kraft,.cover .front,.folder .back,.shelf a{background-color:#a9793f;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .1 0 0 0 0 .03 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(circle at 18% 12%,#d2a666 0,transparent 45%),radial-gradient(circle at 85% 90%,#6d431d 0,transparent 55%)}
+.shelf a{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:150px;padding:18px 16px 18px 30px;color:#2b1608;text-decoration:none;border-radius:3px 8px 8px 3px;box-shadow:inset 14px 0 0 #4b2414,0 10px 22px #0008;transition:transform .2s}
+.shelf a::before{content:"";position:absolute;top:-12px;right:18px;width:42%;height:12px;background:#a9793f;border-radius:6px 6px 0 0}
+.shelf a:hover{transform:translateY(-6px)}.shelf small{font:400 .8em "Special Elite","Courier New",monospace}.shelf b{font-family:Limelight,Georgia,serif;font-weight:400;font-size:1.15em;line-height:1.2}
+.desk{display:flex;flex-direction:column;align-items:center;padding:12px 0;perspective:1600px}
+.folder{position:relative;width:min(86vw,430px);height:min(72svh,580px);min-height:480px;transform-style:preserve-3d}
+.folder .back{position:absolute;inset:0;border-radius:4px 12px 12px 4px;box-shadow:0 24px 50px #000a;filter:brightness(.72)}
+.folder .back::before{content:"";position:absolute;top:-18px;right:34px;width:38%;height:19px;background:#a9793f;border-radius:8px 8px 0 0}
+.sheet{position:absolute;inset:14px 16px 14px 22px;background:#efdfbb;box-shadow:0 1px 6px #0006;transition:transform .7s ease 1.1s}
+.sheet+.sheet{background:#f6e9cb;transform:rotate(-1.2deg)}
+.sheet+.sheet::after{content:"";position:absolute;inset:40px 30px;background:repeating-linear-gradient(transparent 0 17px,#7a5b3a55 17px 19px)}
+.cover{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transition:transform 1.15s cubic-bezier(.6,.05,.3,1) .45s}
+.cover>div{position:absolute;inset:0;border-radius:4px 12px 12px 4px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.cover .front{display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:34px 26px 30px 46px;color:#2b1608;box-shadow:inset 24px 0 0 #4b2414,inset 26px 0 0 #d9b06a66,inset 0 0 60px #4b241499,0 4px 16px #0007}
+.cover .front::after{content:"";position:absolute;right:0;top:0;width:54px;height:54px;background:linear-gradient(225deg,#4b2414 49%,transparent 50%);border-radius:0 12px 0 0}
+.cover .rear{transform:rotateY(180deg);background:#c9a164;box-shadow:inset 0 0 70px #6d431daa}
+.label{background:#efdfbb;border:3px double #6b4423;padding:18px 16px;text-align:center;width:100%;font-family:"Special Elite","Courier New",monospace;box-shadow:0 2px 5px #0005;transform:rotate(-.6deg)}
+.label h2{font-size:clamp(25px,6.4vw,34px);margin:.35em 0}.label p{margin:0;font-size:.82em}
+.stamp{position:relative;z-index:2;font:400 1.25em "Special Elite","Courier New",monospace;letter-spacing:.18em;color:#8d1c14;border:3px solid #8d1c14;border-radius:5px;padding:5px 14px;transform:rotate(-9deg);opacity:.82}
+.string{position:absolute;left:24px;right:0;top:67%;height:9px;background:repeating-linear-gradient(115deg,#8d1c14 0 6px,#b4372a 6px 10px);box-shadow:0 3px 4px #0006;transition:transform .45s,opacity .45s}
+.seal{position:absolute;right:calc(22% - 24px);top:calc(67% - 24px);width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d2503c,#8d1c14 55%,#5c0e0a);box-shadow:0 4px 7px #0008;color:#f4c9b0;display:flex;align-items:center;justify-content:center;font:400 24px Limelight,serif;transition:transform .45s,opacity .45s}
+.cover button{position:relative;z-index:2;background:#2b1608;border-color:#2b1608;color:#f6e9cb;box-shadow:0 5px 12px #0007}
+.folder.open .string{transform:translateX(70%);opacity:0}.folder.open .seal{transform:translateY(60px) rotate(70deg);opacity:0}
+.folder.open .cover{transform:rotateY(-158deg)}
+.folder.open .sheet{transform:translateY(-22px)}.folder.open .sheet+.sheet{transform:translateY(-46px) rotate(1deg)}
+.dossier{max-width:760px;margin:auto;animation:rise .7s ease both}@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+.dossier .paper{box-shadow:0 14px 34px #0008,inset 0 0 70px #a9793f66;margin-bottom:28px}
+.who{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px;align-items:center}@media(max-width:560px){.who{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.who figure{width:190px}}
+.who figure{margin:0;background:#fffaf0;padding:10px 10px 30px;box-shadow:0 5px 14px #0006;transform:rotate(-2.5deg)}.who svg{display:block;width:100%;background:#d9b991;filter:sepia(.55) contrast(1.05)}
+.who h2{font-size:clamp(28px,4vw,42px)}
+.typed{font-family:"Special Elite","Courier New",monospace}.typed h3,.who h2{color:#5c1a10}
+.scrap{background:#fff4d8;color:var(--dark);text-align:center;padding:28px 20px;margin-bottom:28px;transform:rotate(-1deg);clip-path:polygon(0 9%,8% 0,19% 11%,33% 2%,47% 10%,61% 0,74% 9%,88% 1%,100% 12%,97% 52%,100% 88%,87% 100%,72% 91%,58% 99%,41% 90%,27% 100%,12% 92%,0 98%,3% 55%)}
+.scrap b{display:block;font:400 clamp(24px,5vw,36px)/1.25 "Special Elite","Courier New",monospace}.scrap span{font-size:.85em}
+</style>
+<div class="in" id="fasc"></div></section>
 <div id="scene" hidden></div>
 
 <script>{
@@ -146,7 +187,7 @@ const face=s=>`<svg viewBox="0 0 100 124" aria-hidden="true"><path d="M8 124c0-3
 const C=[
 {k:'pro',s:'Prologo',when:'Aperitivo',min:20,max:25,h:'Cent’anni stanotte',
  story:`<p>31 dicembre 1926. Al Grand Hotel Aurora nevica da due giorni. In salone quaranta ospiti alzano i calici mentre la torre batte la mezzanotte. Dieci, undici, dodici. E poi tredici.</p><p>Alle 00:10 trovano il padrone di casa, Ottavio Valdemarin, morto nella stanza dell’orologio. L’orologio che ha in tasca è rotto e fermo alle 23:50. Ma alle 23:50 le sette persone che potevano entrare nella torre erano tutte in salone, sotto gli occhi di tutti.</p><p>Il caso fu chiuso senza un colpevole. Il notaio ha conservato le carte per cent’anni esatti. Stanotte, a mezzanotte, andranno bruciate.</p>`,
- th:'Le sette deposizioni',trial:`<p>Aprite il messaggio che avete ricevuto. A turno, presentate il vostro sospettato e raccontate che cosa ha dichiarato, con parole vostre, in circa un minuto e mezzo. Tenete il telefono a portata di mano: vorrete ricontrollare gli orari.</p><ul><li><b>Sei dicono tutta la verità.</b> Uno solo mente, e mente su dove si trovava.</li><li>Chi ha ucciso ha agito da solo.</li><li>Ognuno ha in tasca un frammento di carta strappata. Per ora tenetelo per voi.</li></ul>`,bell:1,
+ th:'Le sette deposizioni',trial:`<p>Aprite il vostro fascicolo o il messaggio che avete ricevuto. A turno, presentate il vostro sospettato e raccontate che cosa ha dichiarato, con parole vostre, in circa un minuto e mezzo. Tenete il telefono a portata di mano: vorrete ricontrollare gli orari.</p><ul><li><b>Sei dicono tutta la verità.</b> Uno solo mente, e mente su dove si trovava.</li><li>Chi ha ucciso ha agito da solo.</li><li>Ognuno ha in tasca un frammento di carta strappata. Per ora tenetelo per voi.</li></ul>`,bell:1,
  q:'Se tutti erano in salone alle 23:50, come può essere stato uno dei sette?'},
 {k:'stanza',s:'La stanza',when:'Antipasto',min:8,max:10,h:'La stanza dell’orologio',sec:45,
  story:`<p>L’archivio contiene una sola immagine della scena del delitto, ripresa pochi minuti dopo il ritrovamento. La lastra è fragile: la luce la rovina. Potete guardarla per quarantacinque secondi, poi mai più.</p>`,
@@ -266,7 +307,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(D.d){st.done[c.k]=D.d;clearInterval(tm.id);tm.id=0;save();draw(1);$('clue').scrollIntoView({block:'center'});return}
  if(D.t){st.time=Math.min(1465,Math.max(1375,st.time+ +D.t));msg='';save();return draw(1)}
  if(D.copy||D.read){const s=S.find(x=>x.id===(D.copy||D.read)),t=letter(s);if(D.read)return peek(s,t);const ok=()=>{b.textContent='Copiato';setTimeout(()=>b.textContent='Copia',2500)};try{navigator.clipboard.writeText(t).then(ok,()=>peek(s,t))}catch(x){peek(s,t)}return}
+ if(D.link)return copyLink(b,S.find(x=>x.id===D.link));
  switch(b.id){
+ case'fopen':return openFile();case'fclose':files($('fasc').dataset.id);return scrollTo(0,0);
  case'b13':return bell(13);case'b12':return bell(12);case'bst':return stopBell();case'see':return showScene();
  case'tgo':return ttog();case'trs':tset(c.sec);return tdraw();
  case'dks':{const k=c.k;if($('dk').innerHTML){$('dk').innerHTML='';b.textContent=c.dl}else{const i=st.dk[k]||0;$('dk').innerHTML=`<div class="secret">${c.deck[i%c.deck.length]}</div>`;st.dk[k]=i+1;save();b.textContent='Nascondi'}return}
@@ -281,13 +324,26 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  case'reset':if(b.dataset.sure){st=fresh();delete b.dataset.sure;b.textContent='Azzera la partita';$('rmsg').textContent='Partita azzerata.';save();tset(0);draw(1)}else{b.dataset.sure=1;b.textContent='Tocca ancora per confermare'}return}
 });
 const letter=s=>`IL TREDICESIMO RINTOCCO\nGrand Hotel Aurora, 31 dicembre 1926\n\nQuesta è la deposizione di ${s.n.toUpperCase()}. A tavola la racconterai agli altri con parole tue. Non anticipare nulla prima della cena.\n\n«${s.t}»\n\nHai anche un frammento di carta strappata. Tienilo segreto finché la storia non lo chiede:\n${s.f}`;
+/* fascicoli: #fascicolo-<id> mostra un solo personaggio, senza menu né collegamenti ad altro */
+let fto=0;
+function dossier(s){const i=S.indexOf(s);return `<div class="desk"><div class="folder" id="folder"><div class="back"></div><div class="sheet"></div><div class="sheet"></div><div class="cover"><div class="rear"></div><div class="front"><div class="label"><p>Grand Hotel Aurora<br>Atti del 31 dicembre 1926</p><h2>${s.n}</h2><p>Fascicolo n. ${i+1} di ${S.length}</p></div><i class="string"></i><i class="seal" aria-hidden="true">A</i><span class="stamp">RISERVATO</span><button id="fopen">Apri il fascicolo</button></div></div></div></div>`}
+function contents(s){return `<div class="dossier"><div class="paper who"><figure>${face(s)}</figure><div><p class="typed">Scheda personaggio</p><h2 id="fname" tabindex="-1">${s.n}</h2><p>${s.r}</p></div></div>
+<div class="paper typed"><h3>La deposizione</h3>${('«'+s.t+'»').split('\n\n').map(x=>`<p>${x}</p>`).join('')}</div>
+<div class="scrap"><span>Il tuo frammento di carta. Tienilo segreto finché la storia non lo chiede.</span><b>${s.f}</b></div>
+<p>A tavola racconterai questa deposizione agli altri con parole tue. Non anticipare nulla prima della cena.</p>
+<div class="row"><button id="fclose">Richiudi il fascicolo</button></div></div>`}
+function files(id){clearTimeout(fto);const s=S.find(x=>x.id===id);
+ $('fasc').innerHTML=s?dossier(s):`<h2>I fascicoli</h2><p>Sette faldoni, uno a testa. Ognuno apra soltanto il proprio.</p><div class="shelf">${S.map((x,i)=>`<a href="#fascicolo-${x.id}"><small>Fascicolo n. ${i+1}</small><b>${x.n}</b></a>`).join('')}</div>`;
+ $('fasc').dataset.id=s?s.id:''}
+function openFile(){const f=$('folder'),s=S.find(x=>x.id===$('fasc').dataset.id);$('fopen').disabled=true;f.classList.add('open');fto=setTimeout(()=>{$('fasc').innerHTML=contents(s);scrollTo(0,0);$('fname').focus({preventScroll:true})},matchMedia('(prefers-reduced-motion:reduce)').matches?0:2000)}
+function copyLink(b,s){const u=location.href.split('#')[0]+'#fascicolo-'+s.id,ok=()=>{b.textContent='Copiato';setTimeout(()=>b.textContent='Link',2500)};try{navigator.clipboard.writeText(u).then(ok,()=>peek(s,u))}catch(x){peek(s,u)}}
 function peek(s,t){$('plab').textContent=s.n;$('ptext').value=t;$('peek').hidden=false;$('ptext').focus();$('ptext').select()}
-$('send').innerHTML=S.map(s=>`<div><b>${s.n}</b><span style="display:flex;gap:8px;flex:none"><button data-copy="${s.id}" aria-label="Copia la deposizione di ${s.n}">Copia</button><button data-read="${s.id}" aria-label="Apri la deposizione di ${s.n}">Apri</button></span></div>`).join('');
+$('send').innerHTML=S.map(s=>`<div><b>${s.n}</b><span style="display:flex;gap:8px;flex:none"><button data-copy="${s.id}" aria-label="Copia la deposizione di ${s.n}">Copia</button><button data-read="${s.id}" aria-label="Apri la deposizione di ${s.n}">Apri</button>${location.protocol.startsWith('http')?`<button data-link="${s.id}" aria-label="Copia il link al fascicolo di ${s.n}">Link</button>`:''}</span></div>`).join('');
 $('plan').innerHTML=C.map(c=>`<div class="${c.cut?'cut':''}"><span>${c.when}</span><span><i style="width:${c.max/.3}%">${c.h}, ${c.min}-${c.max} min</i></span></div>`).join('');
 $('tl').innerHTML='<div><b>Albergo</b><b>Ora vera</b><span></span></div>'+[['22:55','23:15','Fischia il treno della notte'],['23:05','23:25','Arriva Tancredi'],['23:15','23:35','Appuntamento nella torre'],['23:30','23:50','Muore Ottavio, si rompe l’orologio da tasca'],['23:40','00:00','Fuochi in paese'],['23:45','00:05','Tutti e sette in salone'],['00:00','00:20','Brindisi e tredici rintocchi'],['00:10','00:30','Il ritrovamento']].map(r=>`<div><b>${r[0]}</b><b>${r[1]}</b><span>${r[2]}</span></div>`).join('');
 $('why').innerHTML=S.filter(s=>s.no).map(s=>`<div>${s.no}</div>`).join('');
-const V=['inizio','prepara','gioco','taccuino','soluzione'];
-function route(){const h=V.includes(location.hash.slice(1))?location.hash.slice(1):'inizio';V.forEach(v=>$('v-'+v).hidden=v!==h);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(h!=='soluzione'){$('lock').hidden=false;$('sol').hidden=true}scrollTo(0,0)}
+const V=['inizio','prepara','fascicoli','gioco','taccuino','soluzione'];
+function route(){const [,id]=location.hash.match(/^#fascicolo-(\w+)$/)||[],file=S.some(s=>s.id===id);document.body.classList.toggle('solo',file);const h=file?'fascicoli':V.includes(location.hash.slice(1))?location.hash.slice(1):'inizio';if(h==='fascicoli')files(file?id:'');V.forEach(v=>$('v-'+v).hidden=v!==h);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(h!=='soluzione'){$('lock').hidden=false;$('sol').hidden=true}scrollTo(0,0)}
 addEventListener('hashchange',route);
 const start=d=>{let o=d&&d.st;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(o&&typeof o.c==='number'&&C[o.c])st={...fresh(),...o};tset(C[st.c].sec||0);draw(1);route()};
 window.claude?.hot?.snapshot?.(()=>({st}));

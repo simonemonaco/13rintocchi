@@ -21,7 +21,7 @@ generated:
 
 ## Le deposizioni
 
-Aprite il messaggio che avete ricevuto. A turno, presentate il vostro sospettato e raccontate che cosa ha dichiarato, con parole vostre, in circa un minuto e mezzo. Tenete il telefono a portata di mano: vorrete ricontrollare gli orari.
+Aprite il vostro fascicolo o il messaggio che avete ricevuto. A turno, presentate il vostro sospettato e raccontate che cosa ha dichiarato, con parole vostre, in circa un minuto e mezzo. Tenete il telefono a portata di mano: vorrete ricontrollare gli orari.
 
 - **Sei dicono tutta la verità.** Uno solo mente, e mente su dove si trovava.
 - Chi ha ucciso ha agito da solo.

@@ -24,4 +24,6 @@ Serve circa mezz'ora.
 
 Il biglietto strappato della prova 3 non va preparato: i sette frammenti sono già in fondo alle deposizioni.
 
-In alternativa ai messaggi, a tavola passate un telefono e ognuno apre solo la propria deposizione.
+La sezione «Fascicoli» ha una pagina per personaggio: un faldone da aprire, con ritratto, scheda, deposizione e frammento. Se la pagina è pubblicata su un sito, il pulsante «Link» in «Prepara» copia l'indirizzo del singolo fascicolo, da inoltrare al posto del messaggio.
+
+In alternativa, a tavola passate un telefono e ognuno apre solo il proprio fascicolo.
