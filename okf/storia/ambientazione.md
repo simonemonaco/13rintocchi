@@ -15,7 +15,7 @@ generated:
 
 31 dicembre 1926. Al Grand Hotel Aurora nevica da due giorni. In salone quaranta ospiti alzano i calici mentre la torre batte la mezzanotte. Dieci, undici, dodici. E poi tredici.
 
-Alle 00:10 trovano il padrone di casa, Ottavio Valdemarin, morto nella stanza dell’orologio. L’orologio che ha in tasca è rotto e fermo alle 23:50. Ma a quell’ora le sette persone che potevano entrare nella torre erano tutte in salone, sotto gli occhi di tutti.
+Alle 00:10 trovano il padrone di casa, Ottavio Valdemarin, morto nella stanza dell’orologio. L’orologio che ha in tasca è rotto e fermo alle 23:50. Ma alle 23:50 le sette persone che potevano entrare nella torre erano tutte in salone, sotto gli occhi di tutti.
 
 Il caso fu chiuso senza un colpevole. Il notaio ha conservato le carte per cent’anni esatti. Stanotte, a mezzanotte, andranno bruciate.
 

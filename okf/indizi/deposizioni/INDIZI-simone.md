@@ -19,8 +19,7 @@ Durante il concerto, dalle 23:10 alle 23:35, ero in terrazza a fumare, da solo. 
 
 Ottavio aveva un’ossessione che condivido: l’ora esatta. Ogni sera alle 20:00 saliva alla torre e regolava il grande orologio sul segnale telegrafico della stazione. Nello stesso istante regolava il suo orologio da tasca. Quella sera ero con lui: tutti e due perfetti, al secondo.
 
-L’orologio della torre comanda tutti gli altri dell’albergo. Se sbaglia lui, sbagliano tutti.
-
+L’orologio della torre comanda tutti gli altri dell’albergo.
 ## Frammento di carta
 
 Da tenere segreto finché la storia non lo chiede: **ALLA TORRE**

@@ -51,8 +51,8 @@ Sul retro, a matita, l’appunto del parroco: «Fuochi in paese accesi a mezzano
 
 ## 6. La lettera nascosta
 
-Il ragazzo indicava una fessura nel muro. Dentro c’era una lettera dell’università, indirizzata a Ottavio. Il nome è bruciato, il resto si legge:
+Il ragazzo lavorava per il muratore dell’albergo. A novembre avevano chiuso con i mattoni la canna fumaria della biblioteca, fino a primavera; a dicembre toccava alle crepe della torre. Indicava proprio una fessura nel muro. Dentro c’era una lettera dell’università, indirizzata a Ottavio. Il nome è bruciato, il resto si legge:
 
 «In risposta alla Vostra: la persona di cui chiedete notizie **non ha mai conseguito il titolo di cui si fregia**».
 
-**Parlatene:** Chi, tra i sette, si presenta con un titolo?
+**Parlatene:** Che cosa aveva scoperto Ottavio? E chi aveva tutto da perdere?

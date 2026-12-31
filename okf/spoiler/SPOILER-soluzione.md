@@ -38,7 +38,7 @@ Alle 23:15 dell’albergo incontrò Ottavio, bevve con lui e lo colpì. Poi rupp
 
 - Caterina cantava davanti a quaranta persone dalle 23:10 alle 23:35. Alle 23:30 dell’albergo non poteva essere nella torre.
 - Emma è astemia e l’odore dell’anice la fa scappare: non può aver bevuto il secondo bicchierino.
-- Tancredi è arrivato alle 23:05. L’orologio era già stato spostato alle 22:55, quando il treno fischiò, e chi ha ucciso ha agito da solo.
+- Tancredi è arrivato alle 23:05. L’orologio era già stato spostato alle 22:55, quando il treno fischiò. E a mentire è uno solo: le carte smentiscono la deposizione di un altro.
 - Chi ha scritto il biglietto dava del tu a Ottavio. Andrea, in trent’anni, gli ha sempre dato del voi.
 - Il colonnello era al pianoforte davanti a quaranta persone dalle 23:10 alle 23:35. In più dava del voi alla vittima.
 - Il professore aveva il braccio destro ingessato fino alla spalla e la manovella pesa dodici chili. In più dava del voi alla vittima.
@@ -48,11 +48,14 @@ Alle 23:15 dell’albergo incontrò Ottavio, bevve con lui e lo colpì. Poi rupp
 1. Il treno delle 23:15 fischia alle 22:55 e i fuochi di mezzanotte partono alle 23:40: l’albergo è indietro di venti minuti.
 2. L’orologio da tasca era giusto, quindi Ottavio è morto alle 23:30 dell’albergo, durante il concerto.
 3. A quell’ora l’alibi del brindisi non vale più. Contano le due mani, l’anice, il «tu» e la presenza in albergo prima delle 22:55.
-4. La lettera sul titolo falso riguarda solo il dottore, il professore o il colonnello, e conferma.
+4. La lettera sul titolo falso riguarda solo il dottore, il professore o il colonnello, e indica un movente.
+5. Alle 23:30 l’assassino era nella torre, ma tutti dichiarano di essere altrove: è lui l’unico che mente. La canna fumaria della biblioteca era murata da novembre, quindi il camino acceso di Ferrante non poteva esistere. Il bugiardo è lui.
 
 ## L'ultima carta del notaio
 
-Registro delle riparazioni, 2 novembre 1926: «Biblioteca. Canna fumaria murata. Camino inutilizzabile fino a primavera». Smentisce l'unica bugia delle sette deposizioni.
+Registro delle riparazioni, 2 novembre 1926: «Biblioteca. Canna fumaria murata. Camino inutilizzabile fino a primavera».
+
+Ferrante aveva dichiarato di leggere accanto al camino acceso. Era l’unica bugia della sua deposizione, e il ragazzo del muratore ve l’aveva messa sotto gli occhi.
 
 ## Risposta alla domanda sull'ora
 

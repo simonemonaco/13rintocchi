@@ -22,11 +22,11 @@ generated:
 3. **Il biglietto strappato:** Il biglietto dà del tu. Caterina ha elencato le quattro persone che potevano farlo.
 4. **Il telegrafo guasto:** Confrontate gli orari del telegramma con quelli dichiarati dal colonnello e da Caterina.
 5. **Tredici:** Alle 20:00 l’orologio era giusto. Quando il treno delle 23:15 fischiò, era già sbagliato.
-6. **Il testimone muto:** Ci sono un dottore, un professore e un colonnello. Quale dei tre resiste agli altri indizi?
+6. **Il testimone muto:** Tre sospettati si presentano con un titolo. Poi rileggete i lavori del ragazzo: una deposizione non va d’accordo con quei mattoni.
 
 ## Nel finale
 
 1. Tre fatti parlano di ore: il treno, i fuochi, l’orologio rotto. Solo i primi due furono annotati guardando un orologio dell’albergo.
 2. L’albergo era indietro di venti minuti. L’orologio da tasca segnava l’ora vera: togliete venti minuti e avrete l’ora della morte secondo l’albergo.
 3. Ottavio è morto durante il concerto. Escludete chi era sul palco, chi aveva un braccio solo, chi non beve anice e chi gli dava del voi. Ne restano due.
-4. Alle 22:55 l’orologio era già stato spostato. Chi non era ancora arrivato non può averlo toccato.
+4. Alle 22:55 l’orologio era già stato spostato. Chi non era ancora arrivato non può averlo toccato. Per esserne certi, rileggete i lavori del ragazzo: una deposizione non va d’accordo con quei mattoni.

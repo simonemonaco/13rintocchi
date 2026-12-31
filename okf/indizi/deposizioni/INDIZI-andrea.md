@@ -17,7 +17,7 @@ generated:
 
 Durante il concerto, dalle 23:10 alle 23:35, ero in cucina, da sola, a lucidare i calici per il brindisi.
 
-Le chiavi le tengo io. Nel pomeriggio il professore ha voluto quella della torre, per il panorama, e l’ha resa prima delle sei. Dopo cena, alle nove, il dottore mi ha chiesto quella dell’ultimo piano, per una cameriera con la febbre.
+Le chiavi le tengo io, e quel giorno le volevano tutti. Nel pomeriggio il professore ha chiesto quella della torre, per il panorama, e l’ha resa prima delle sei. Dopo cena, verso le nove, la signorina Emma ha voluto quella della soffitta, per un baule; il dottore quella dell’ultimo piano, per una cameriera con la febbre; il colonnello quella della veranda, per il sigaro.
 
 La signorina Emma non tocca un goccio di alcol. Se sente odore di anice, poi, deve uscire dalla stanza.
 

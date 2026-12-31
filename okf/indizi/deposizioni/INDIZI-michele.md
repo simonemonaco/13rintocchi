@@ -17,7 +17,7 @@ generated:
 
 Dalle 23:10 alle 23:35 ho accompagnato al pianoforte la signora Santacroce, nel salone. Quaranta testimoni.
 
-Poco prima ero in veranda e ho sentito fischiare il treno della notte, quello che passa alle 23:15. L’orologio dell’albergo segnava le 22:55. Ai miei tempi le ferrovie erano una cosa seria.
+Poco prima ero in veranda e ho sentito fischiare il treno della notte, giù in valle. Per abitudine militare ho guardato l’orologio dell’albergo: le 22:55.
 
 Il prestigiatore è arrivato alle 23:05, coperto di neve: gli ho aperto io la porta. Tutti gli altri erano in albergo dal pranzo.
 
