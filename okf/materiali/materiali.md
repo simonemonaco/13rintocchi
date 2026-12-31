@@ -8,7 +8,7 @@ language: it
 status: stable
 generated:
   by: claude-opus/5.6
-  at: "2026-12-30T19:46:43Z"
+  at: "2026-12-31T09:20:30Z"
 ---
 
 # Materiali necessari
@@ -17,9 +17,10 @@ generated:
 - Un telefono a testa per la propria deposizione.
 - Una decina di fogli bianchi e qualche penna.
 - Due sciarpe o tovaglioli per bendare gli occhi.
-- Cinque assaggi, per esempio cannella, miele, limone, cioccolato fondente e semi di finocchio o anice.
+- Una bevanda con almeno cinque ingredienti riconoscibili, per esempio succo di mela, cannella, miele, limone e zenzero.
+- Due bicchieri per chi assaggia.
 - Una scatola chiusa con dentro la bottiglia di mezzanotte o un dolce.
 
-**Allergie:** chiedete a tutti prima di scegliere gli assaggi.
+**Allergie:** chiedete a tutti prima di scegliere gli ingredienti.
 
 Da qui si passa alla [preparazione](preparazione.md).

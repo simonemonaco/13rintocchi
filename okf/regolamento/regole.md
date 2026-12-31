@@ -8,7 +8,7 @@ language: it
 status: stable
 generated:
   by: claude-opus/5.6
-  at: "2026-12-30T19:46:43Z"
+  at: "2026-12-31T09:20:30Z"
 ---
 
 # Regole del gioco
@@ -16,12 +16,12 @@ generated:
 ## In breve
 
 - Sette giocatori, una sola squadra. Nessuno dei giocatori è l'assassino.
-- Durata: circa un'ora e mezza di gioco, distribuita sulla cena.
+- Durata: fra 1h35 e 2h05 di gioco, oltre al tempo per mangiare. Vedi [ritmo e tagli](ritmo-e-tagli.md).
 - Chi organizza può giocare: la pagina in `gioco/index.html` guida la serata.
 
 ## Le deposizioni
 
-Aprite il messaggio che avete ricevuto. A turno, presentate il vostro sospettato e raccontate che cosa ha dichiarato, con parole vostre. Tenete il telefono a portata di mano: vorrete ricontrollare gli orari.
+Aprite il messaggio che avete ricevuto. A turno, presentate il vostro sospettato e raccontate che cosa ha dichiarato, con parole vostre, in circa un minuto e mezzo. Tenete il telefono a portata di mano: vorrete ricontrollare gli orari.
 
 - **Sei dicono tutta la verità.** Uno solo mente, e mente su dove si trovava.
 - Chi ha ucciso ha agito da solo.

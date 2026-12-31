@@ -8,7 +8,7 @@ language: it
 status: stable
 generated:
   by: claude-opus/5.6
-  at: "2026-12-30T19:46:43Z"
+  at: "2026-12-31T09:20:30Z"
 ---
 
 # Il biglietto strappato
@@ -16,14 +16,18 @@ generated:
 | | |
 |---|---|
 | Momento | Tra primo e secondo |
-| Durata | 5 minuti |
+| Durata | 7-10 minuti |
 | Timer | 120 secondi |
 | Serve | Sette fogli e penne |
 | Se si va lunghi | Si può saltare, l'indizio arriva comunque |
 
 ## Come si gioca
 
-Ognuno copi il proprio frammento su un foglio, a lettere grandi. Quando parte il tempo, alzatevi e mettetevi in fila in modo che il messaggio abbia senso. **Nessuno può parlare** né toccare il foglio di un altro. Avete due minuti.
+Il vostro frammento è **in fondo alla deposizione** che avete ricevuto. Ognuno lo copi su un foglio, a lettere grandi. Quando parte il tempo, alzatevi e mettetevi in fila in modo che il messaggio abbia senso. **Nessuno può parlare** né toccare il foglio di un altro. Avete due minuti.
+
+## Dove si trova il biglietto
+
+Il testo è già pronto, diviso in sette frammenti. Ognuno è in fondo a una deposizione, sotto «Frammento di carta»: non c'è nulla da stampare. Il messaggio ricomposto compare sullo schermo a fine prova.
 
 ## Collegamenti
 

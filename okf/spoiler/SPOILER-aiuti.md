@@ -8,7 +8,7 @@ language: it
 status: stable
 generated:
   by: claude-opus/5.6
-  at: "2026-12-30T19:46:43Z"
+  at: "2026-12-31T09:20:30Z"
 ---
 
 # Aiuti progressivi
@@ -17,10 +17,10 @@ generated:
 
 ## Durante le prove
 
-1. **La stanza dell’orologio:** Riascoltate la deposizione di Livia: parla di qualcuno che a cena aveva bisogno di aiuto.
-2. **I due bicchierini:** Ines conosce le abitudini di tutti. Rileggete che cosa dice della signorina Livia.
-3. **Il biglietto strappato:** Il biglietto dà del tu. Elvira ha elencato le quattro persone che potevano farlo.
-4. **Il telegrafo guasto:** Confrontate gli orari del telegramma con quelli dichiarati dal colonnello e da Elvira.
+1. **La stanza dell’orologio:** Riascoltate la deposizione di Emma: parla di qualcuno che a cena aveva bisogno di aiuto.
+2. **I due bicchierini:** Andrea conosce le abitudini di tutti. Rileggete che cosa dice della signorina Emma.
+3. **Il biglietto strappato:** Il biglietto dà del tu. Caterina ha elencato le quattro persone che potevano farlo.
+4. **Il telegrafo guasto:** Confrontate gli orari del telegramma con quelli dichiarati dal colonnello e da Caterina.
 5. **Tredici:** Alle 20:00 l’orologio era giusto. Quando il treno delle 23:15 fischiò, era già sbagliato.
 6. **Il testimone muto:** Ci sono un dottore, un professore e un colonnello. Quale dei tre resiste agli altri indizi?
 

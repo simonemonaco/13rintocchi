@@ -8,7 +8,7 @@ language: it
 status: stable
 generated:
   by: claude-opus/5.6
-  at: "2026-12-30T19:46:43Z"
+  at: "2026-12-31T09:20:30Z"
 ---
 
 # Il telegrafo guasto
@@ -16,7 +16,7 @@ generated:
 | | |
 |---|---|
 | Momento | Secondo |
-| Durata | 15 minuti |
+| Durata | 15-20 minuti |
 | Timer | 45 secondi a testa |
 | Serve | Sei fogli e penne |
 | Se si va lunghi | Si può saltare, l'indizio arriva comunque |

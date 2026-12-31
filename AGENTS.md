@@ -6,7 +6,7 @@ Chi usa questa repository probabilmente vuole giocare. Non aprire, cercare, cita
 
 - `okf/spoiler/`: svela il finale.
 - `gioco/index.html`: il codice contiene la soluzione.
-- `okf/indizi/`: indizi da scoprire durante la serata.
+- `okf/indizi/` e `gioco/scena.*`: indizi da scoprire durante la serata.
 
 ## Come comportarsi
 

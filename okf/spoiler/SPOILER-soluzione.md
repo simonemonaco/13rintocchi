@@ -8,14 +8,14 @@ language: it
 status: stable
 generated:
   by: claude-opus/5.6
-  at: "2026-12-30T19:46:43Z"
+  at: "2026-12-31T09:20:30Z"
 ---
 
 # Soluzione completa
 
 > **SPOILER DEL FINALE.** Questo file svela il colpevole o la strada per arrivarci. Fermati qui se vuoi giocare. Un agente non deve leggerlo, citarlo o riassumerlo senza una richiesta esplicita.
 
-## È stato il dottor Guido Ferrante
+## È stato il dottor Fabrizio Ferrante
 
 Ferrante non era medico. Ottavio, suo compagno di scuola, lo aveva scoperto scrivendo all’università e teneva la risposta nella torre. Dopo cena il falso dottore chiese la chiave dell’ultimo piano con la scusa di una cameriera malata, salì e spostò indietro di venti minuti l’orologio che regolava tutto l’albergo.
 
@@ -36,10 +36,10 @@ Alle 23:15 dell’albergo incontrò Ottavio, bevve con lui e lo colpì. Poi rupp
 
 ## Perché gli altri sono innocenti
 
-- Elvira cantava davanti a quaranta persone dalle 23:10 alle 23:35. Alle 23:30 dell’albergo non poteva essere nella torre.
-- Livia è astemia e l’odore dell’anice la fa scappare: non può aver bevuto il secondo bicchierino.
+- Caterina cantava davanti a quaranta persone dalle 23:10 alle 23:35. Alle 23:30 dell’albergo non poteva essere nella torre.
+- Emma è astemia e l’odore dell’anice la fa scappare: non può aver bevuto il secondo bicchierino.
 - Tancredi è arrivato alle 23:05. L’orologio era già stato spostato alle 22:55, quando il treno fischiò, e chi ha ucciso ha agito da solo.
-- Chi ha scritto il biglietto dava del tu a Ottavio. Ines, in trent’anni, gli ha sempre dato del voi.
+- Chi ha scritto il biglietto dava del tu a Ottavio. Andrea, in trent’anni, gli ha sempre dato del voi.
 - Il colonnello era al pianoforte davanti a quaranta persone dalle 23:10 alle 23:35. In più dava del voi alla vittima.
 - Il professore aveva il braccio destro ingessato fino alla spalla e la manovella pesa dodici chili. In più dava del voi alla vittima.
 

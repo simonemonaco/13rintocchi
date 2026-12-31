@@ -8,12 +8,12 @@ language: it
 status: stable
 generated:
   by: claude-opus/5.6
-  at: "2026-12-30T19:46:43Z"
+  at: "2026-12-31T09:20:30Z"
 ---
 
 # Origine e fonti
 
-Trama, personaggi e indizi sono originali. Le prove riprendono giochi di società tradizionali: memoria, assaggio al buio, telefono senza fili disegnato, conta collettiva, mimo.
+Trama, personaggi e indizi sono originali. Le prove riprendono giochi di società tradizionali: memoria, assaggio a occhi bendati, telefono senza fili disegnato, conta collettiva, mimo.
 
 ## Giochi valutati
 

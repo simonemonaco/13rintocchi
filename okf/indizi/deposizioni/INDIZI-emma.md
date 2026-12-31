@@ -1,17 +1,17 @@
 ---
 spoiler: indizi
 type: Deposizione
-title: "Deposizione di Livia Valdemarin"
+title: "Deposizione di Emma Valdemarin"
 description: "Da consegnare a un solo giocatore."
 tags: [indizi, deposizione]
 language: it
 status: stable
 generated:
   by: claude-opus/5.6
-  at: "2026-12-30T19:46:43Z"
+  at: "2026-12-31T09:20:30Z"
 ---
 
-# Deposizione di Livia Valdemarin
+# Deposizione di Emma Valdemarin
 
 > **ATTENZIONE, INDIZI.** Questo file anticipa materiale da scoprire durante la serata. Chi gioca non deve leggerlo prima del momento previsto.
 
