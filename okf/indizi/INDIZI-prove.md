@@ -17,7 +17,7 @@ generated:
 
 ## 1. L’arma
 
-Verbale della gendarmeria: la vittima è stata colpita con la manovella dell’orologio. È di ferro e pesa dodici chili. Per sollevarla e usarla servono due braccia sane.
+Verbale della gendarmeria: la vittima è stata colpita con la manovella dell’orologio. È di ferro, pesa dodici chili e con una mano sola non si solleva.
 
 **Parlatene:** Chi non avrebbe potuto sollevarla?
 
@@ -47,12 +47,12 @@ Sul retro, a matita, l’appunto del parroco: «Fuochi in paese accesi a mezzano
 
 «Il meccanismo è sano. Il rintocco in più ha una sola spiegazione: qualcuno ha spostato le lancette a mano, senza fermare la suoneria. È successo dopo la regolazione delle otto di sera.»
 
-**Parlatene:** Quando è stato spostato? Chi era già in albergo?
+**Parlatene:** Quando è stato spostato? E a chi faceva comodo?
 
 ## 6. La lettera nascosta
 
-Il ragazzo lavorava per il muratore dell’albergo. A novembre avevano chiuso con i mattoni la canna fumaria della biblioteca, fino a primavera; a dicembre toccava alle crepe della torre. Indicava proprio una fessura nel muro. Dentro c’era una lettera dell’università, indirizzata a Ottavio. Il nome è bruciato, il resto si legge:
+Il ragazzo lavorava per il muratore dell’albergo. A novembre avevano chiuso con i mattoni la canna fumaria della biblioteca, fino a primavera; a dicembre toccava alle crepe della torre. Indicava proprio una fessura nel muro. Dentro c’erano un diploma e una lettera dell’università, indirizzata a Ottavio. L’umidità ha cancellato il nome da tutti e due, il resto si legge:
 
-«In risposta alla Vostra: la persona di cui chiedete notizie **non ha mai conseguito il titolo di cui si fregia**».
+«Vi rendiamo il diploma che ci avete mandato: è falso. La persona di cui chiedete notizie **non ha mai conseguito il titolo di cui si fregia**».
 
 **Parlatene:** Che cosa aveva scoperto Ottavio? E chi aveva tutto da perdere?

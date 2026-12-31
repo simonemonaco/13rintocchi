@@ -15,7 +15,7 @@ generated:
 
 > **ATTENZIONE, INDIZI.** Questo file anticipa materiale da scoprire durante la serata. Chi gioca non deve leggerlo prima del momento previsto.
 
-Durante il concerto, dalle 23:10 alle 23:35, ero in biblioteca, da solo. Un buon libro, il camino acceso, la porta chiusa: la musica lirica mi dà il mal di testa.
+Durante il concerto, dalle 23:10 alle 23:35, ero in biblioteca, da solo, a porta chiusa: la musica lirica mi dà il mal di testa. Avevo un buon libro, e il camino acceso tirava a meraviglia.
 
 Ho esaminato io il corpo. L’orologio da tasca era rotto, fermo alle 23:50, e quell’ora ho scritto nel referto.
 

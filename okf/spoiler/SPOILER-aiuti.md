@@ -29,4 +29,4 @@ generated:
 1. Tre fatti parlano di ore: il treno, i fuochi, l’orologio rotto. Solo i primi due furono annotati guardando un orologio dell’albergo.
 2. L’albergo era indietro di venti minuti. L’orologio da tasca segnava l’ora vera: togliete venti minuti e avrete l’ora della morte secondo l’albergo.
 3. Ottavio è morto durante il concerto. Escludete chi era sul palco, chi aveva un braccio solo, chi non beve anice e chi gli dava del voi. Ne restano due.
-4. Alle 22:55 l’orologio era già stato spostato. Chi non era ancora arrivato non può averlo toccato. Per esserne certi, rileggete i lavori del ragazzo: una deposizione non va d’accordo con quei mattoni.
+4. Alle 22:55 l’orologio era già stato spostato, e chi lo spostò si preparava l’alibi. Chi non era ancora arrivato non può essere stato. Per esserne certi, rileggete i lavori del ragazzo: una deposizione non va d’accordo con quei mattoni.

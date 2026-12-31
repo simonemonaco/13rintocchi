@@ -17,6 +17,8 @@ generated:
 
 La slitta si era impantanata nella neve. Sono entrato in albergo per la prima volta quella sera alle 23:05, lo dice anche il registro degli arrivi, e avevo ancora i baffi ghiacciati.
 
+A Ottavio dovevo dei soldi, e lui si teneva in pegno l’anello di mio padre. Gliel’avevo già chiesto indietro due volte.
+
 Durante il concerto, dalle 23:10 alle 23:35, ero in cantina, da solo, a preparare un trucco con le bottiglie. Un bicchierino non lo rifiuto mai, ma quello non fa di me un assassino.
 
 Dalle 23:45 in poi eravamo tutti e sette nel salone, fino al ritrovamento. Mi ci gioco il cilindro.
